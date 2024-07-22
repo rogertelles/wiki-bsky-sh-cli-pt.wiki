@@ -278,47 +278,47 @@ Responder à postagem especificada.
 -  `--uri <AT-URI> e --cid <CID>` especifique o valor que será exibido (`[uri:<AT-URI>]`, `[cid:<CID>]`) quando a opção `--output-id` é especificada com a linha do tempo ou comando de feed. Isso indicará a postagem à qual você está respondendo.
 - `--text '<text>'` especifica o texto a ser postado. Recomenda-se usar aspas simples para evitar que espaços, novas linhas e caracteres de escape sejam interpretados pelo shell.
   - Se a entrada padrão (pipe/redirect) for especificada, esta opção será ignorada.
-- `--text-file '<caminho para arquivo de texto>''` specifies the path of the file containing the text to be posted. Only a single file can be specified.
-  - Example: `--text-file '/path/to/a.txt'`
-  - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--image<N> <caminho para o arquivo de imagem>` specifies the image to be attached to the post. Up to 4 can be specified.
-  - `<N>` specifies a number from 1 to 4. If omitted, it is the same as specifying 1. Specify it after `--image` without any spaces.
-- `--alt<N> '<alt text>'` specifies the ALT (alternative) text for the image. This is the description of the image provided for visually impaired and low vision people.
-  - `<N>` specifies a number from 1 to 4 that corresponds to the image specified in `--image<N>`. If omitted, it is the same as specifying 1. Specify it after `--alt` without any spaces.
-- `--linkcard-index <link index>` specifies the link URL to display in the link card when the text contains a link URL. If this option is omitted, it is assumed that `<link index>` is set to 1 (targeting the first link URL).
-  - `<link index>` specifies a number. Specify the appearance order number of multiple link URLs that exist in the text to generate a link card. If you specify 0, no link card will be generated.
-- `--url <display mode>` specifies how the URL contained in the post text is displayed. The following can be specified.
+- `--text-file '<caminho para arquivo de texto>'` especifica o caminho do arquivo que contém o texto a ser postado. Apenas um único arquivo pode ser especificado.
+  - Exemplo: `--text-file '/path/to/a.txt'`
+  - Se a entrada padrão (pipe/redirect) for especificada, esta opção será ignorada.
+- `--image<N> <caminho para o arquivo de imagem>` especifica a imagem a ser anexada à postagem. Até 4 podem ser especificados.
+  - `<N>` especifica um número de 1 a 4. Se omitido, é o mesmo que especificar 1. Especifique após `--image` sem espaços.
+- `--alt<N> '<alt text>'` especifica o texto ALT (alternativo) da imagem. Esta é a descrição da imagem fornecida para pessoas com deficiência visual e baixa visão.
+  - `<N>` especifica um número de 1 a 4 que corresponde à imagem especificada em `--image<N>`. Se omitido, é o mesmo que especificar 1. Especifique após `--alt` sem espaços.
+- `--linkcard-index <link index>` especifica o URL do link a ser exibido no cartão de link quando o texto contém um URL de link. Se esta opção for omitida, assume-se que `<link index>` está definido como 1 (direcionando o primeiro URL do link).
+  - `<link index>` especifica um número. Especifique o número da ordem de aparência de vários URLs de link que existem no texto para gerar um cartão de link. Se você especificar 0, nenhum cartão de link será gerado.
+- `--url <display mode>` especifica como o URL contido no texto da postagem é exibido. O seguinte pode ser especificado.
 
-| String specified for `<display mode>` | Método de exibição de URL |
+| String especificada para `<display mode>` | Método de exibição de URL |
 | --- | --- |
-| `omit-tail` | If the URL is longer than a certain length, it will be shortened by omitting the last part. This is the default if the `--url` option is not specified. |
-| `omit-middle` | If the URL is longer than a certain length, it will be shortened by omitting the middle part. |
-| `full` | Makes the URL as specified without shortening it. However, depending on the display client, it may be abbreviated. |
+| `omit-tail` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a última parte. Este é o padrão se a opção `--url` não for especificada. |
+| `omit-middle` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a parte do meio. |
+| `full` | Torna o URL conforme especificado sem encurtá-lo. No entanto, dependendo do cliente de exibição, pode ser abreviado. |
 
-- `--langs '<language code>[,...]'` specifies the language code (such as en or ja) included in the post. For multiple language codes, specify them as a comma-separated list.
-- `--preview` does not actually post, but only displays (previews) the content of the post for confirmation.
-- `--output-json` outputs in JSON format. This is the response content of the API `app.bsky.feed.getPosts`.
+- `--langs '<language code>[,...]'` especifica o código do idioma (como en ou ja) incluído na postagem. Para códigos de vários idiomas, especifique-os como uma lista separada por vírgulas.
+- `--preview` na verdade não publica, mas apenas exibe (visualiza) o conteúdo da postagem para confirmação.
+- `--output-json` saídas no formato JSON. Este é o conteúdo da resposta da API `app.bsky.feed.getPosts`.
 
-The post will be displayed as the execution result.
+A postagem será exibida como o resultado da execução.
 
-Only one of the `--text` option and the `--text-file` option can be specified.
+Apenas `--text` ou a opção `--text-file` pode ser especificada.
 
-Text can be specified from standard input (pipe/redirect/interactive). If none of the `--text` option, `--text-file` option, and standard input (pipe/redirect) are specified, input will be interactive.
+O texto pode ser especificado a partir da entrada padrão (pipe/redirecionamento/interativo). Se nenhuma das opções `--text`, opção `--text-file` e entrada padrão (pipe/redirect) forem especificadas, a entrada será interativa.
 
-If you specify an image, a link card will not be generated even if a link URL exists in the text.
+Se você especificar uma imagem, um cartão de link não será gerado, mesmo que exista um URL de link no texto.
 
-Newlines at the end of text are ignored.
+Novas linhas no final do texto são ignoradas.
 
-## Repost (`repost`)
-Repost (share to your followers) the specified post.
+## Repostagem (`repost`)
+Reposte (compartilhe com seus seguidores) uma postagem especificada.
 
 ```bsky repost --index <index> [--output-json]```
 
 ```bsky repost --uri <AT-URI> --cid <CID> [--output-json]```
 
-- `--index <index>` specifies the value of `[ViewIndex:<index>]` that is displayed at the beginning of posts displayed using `timeline` or `feed` commands, etc. This will indicate the post to be reposted.
--  `--uri <AT-URI> and --cid <CID>` specify the value that will be displayed (`[uri:<AT-URI>]`, `[cid:<CID>]`) when the --output-id option is specified with the timeline or feed command. This will indicate the post to be reposted.
-- `--output-json` outputs in JSON format. The content is as follows. The `--output-id` option is ignored.
+- `--index <index>` especifica o valor de `[ViewIndex:<index>]` que é exibido no início das postagens exibidas usando os comandos `timeline` ou `feed`, etc. Isso indicará a postagem a ser postada novamente.
+-  `--uri <AT-URI> e --cid <CID>` especifique o valor que será exibido (`[uri:<AT-URI>]`, `[cid:<CID>]`) quando o --output-id option é especificado com a linha do tempo ou comando de feed. Isso indicará a postagem a ser postada novamente.
+- `--output-json` saídas no formato JSON. O conteúdo é o seguinte. A opção `--output-id` é ignorada.
 ```
 {
   "repost":<Response content of API com.atproto.repo.createRecord>,
@@ -326,29 +326,29 @@ Repost (share to your followers) the specified post.
 }
 ```
 
-As the execution result, the post to be reposted and the repost uri (AT-URI) will be displayed.
+Como resultado da execução, será exibido o post a ser repostado e o uri de repostagem (AT-URI).
 
-## Quote post (`quote`)
-Quoting and posting the specified post.
+## Citação de postagem (`quote`)
+Citando e postando a postagem especificada.
 
 ```bsky quote --index <index> [--text '<text>'] [--text-file '<caminho para arquivo de texto>''] [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
 ```bsky quote --uri <AT-URI> --cid <CID> [--text '<text>'] [--text-file '<caminho para arquivo de texto>''] [--image<N> <caminho para o arquivo de imagem> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
-- `--index <index>` specifies the value of `[ViewIndex:<index>]` that is displayed at the beginning of posts displayed using `timeline` or `feed` commands, etc. This indicates the post to quote.
--  `--uri <AT-URI> and --cid <CID>` specify the value that will be displayed (`[uri:<AT-URI>]`, `[cid:<CID>]`) when the --output-id option is specified with the timeline or feed command. This indicates the post to quote.
-- `--text '<text>'` specifies the text to post. It is recommended to use single quotes to prevent spaces, newlines, and escaped characters from being interpreted by the shell.
-  - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--text-file '<caminho para arquivo de texto>''` specifies the path of the file containing the text to be posted. Only a single file can be specified.
+- `--index <index>` especifica o valor de `[ViewIndex:<index>]` que é exibido no início das postagens exibidas usando os comandos `timeline` ou `feed`, etc. Isso indica a postagem a ser citada.
+-  `--uri <AT-URI> e --cid <CID>` especificam o valor que será exibido (`[uri:<AT-URI>]`, `[cid:<CID>]`) quando a opção --output-id para especificada com a linha do tempo ou comando de feed. Isso indica a postagem a ser citada.
+- `--text '<text>'` especifica o texto a ser postado. Recomenda-se usar aspas simples para evitar que espaços, novas linhas e caracteres de escape sejam interpretados pelo shell.
+  - Se a entrada padrão (pipe/redirect) for especificada, esta opção será ignorada.
+- `--text-file '<caminho para arquivo de texto>''` especifica o caminho do arquivo que contém o texto a ser postado. Apenas um único arquivo pode ser especificado.
   - Example: `--text-file '/path/to/a.txt'`
-  - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--image<N> <caminho para o arquivo de imagem>` specifies the image to be attached to the post. Up to 4 can be specified.
-  - `<N>` specifies a number from 1 to 4. If omitted, it is the same as specifying 1. Specify it after `--image` without any spaces.
-- `--alt<N> '<alt text>'` specifies the ALT (alternative) text for the image. This is the description of the image provided for visually impaired and low vision people.
-  - `<N>` specifies a number from 1 to 4 that corresponds to the image specified in `--image<N>`. If omitted, it is the same as specifying 1. Specify it after `--alt` without any spaces.
-- `--linkcard-index <link index>` specifies the link URL to display in the link card when the text contains a link URL. If this option is omitted, it is assumed that `<link index>` is set to 1 (targeting the first link URL).
-  - `<link index>` specifies a number. Specify the appearance order number of multiple link URLs that exist in the text to generate a link card. If you specify 0, no link card will be generated.
-- `--url <display mode>` specifies how the URL contained in the post text is displayed. The following can be specified.
+  - Se a entrada padrão (pipe/redirect) for especificada, esta opção será ignorada.
+- `--image<N> <caminho para o arquivo de imagem>` especifica a imagem a ser anexada à postagem. Até 4 podem ser especificados.
+  - `<N>` especifica um número de 1 a 4. Se omitido, é o mesmo que especificar 1. Especifique após `--image` sem espaços.
+- `--alt<N> '<alt text>'` especifica o texto ALT (alternativo) da imagem. Esta é a descrição da imagem fornecida para pessoas com deficiência visual e baixa visão.
+  - `<N>` especifica um número de 1 a 4 que corresponde à imagem especificada em `--image<N>`. Se omitido, é o mesmo que especificar 1. Especifique após `--alt` sem espaços.
+- `--linkcard-index <link index>` especifica o URL do link a ser exibido no cartão de link quando o texto contém um URL de link. Se esta opção for omitida, será assumido que `<índice do link>` está definido como 1 (direcionando o primeiro URL do link).
+  - `<link index>` especifica um número. Especifique o número da ordem de aparência de vários URLs de link que existem no texto para gerar um cartão de link. Se você especificar 0, nenhum cartão de link será gerado.
+- `--url <display mode>` especifica como o URL contido no texto da postagem é exibido. O seguinte pode ser especificado.
 
 | String specified for `<display mode>` | Método de exibição de URL |
 | --- | --- |
