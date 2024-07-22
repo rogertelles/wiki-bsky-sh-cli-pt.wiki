@@ -86,149 +86,149 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#command-list-help-display-help) |
 | `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#bsky-command-version-number-display-version) |
 
-# Reference by command
-Details for each command outlined in [Command](#command) are provided below.
+# Referência por comando
+Detalhes para cada comando descrito em [Comando](#command) são fornecidos abaixo.
 
 ## Login (`login`)
-Performs authentication and establishes a session (login state) with the specified account.
+Executa autenticação estabelece uma sessão (estado do login) com a conta especificada.
 
-```bsky login [--handle <handle name>] [--password <password>]```
+```bsky login [--handle <NomeDaConta>] [--password <password>]```
 
--  For <handle name>, specify the username of the Bluesky account you are using. The at sign at the beginning of the username is not required. Login using email address is not possible at this time. For the Bluesky default account, the domain name (.bsky.social) is optional. You can also specify a domain that you have set up yourself.
--  For <password>, specify the password corresponding to the handle (user name).
+-  Para <NomeDaConta>, especifique o nome de usuário da conta Bluesky que você está usando. O sinal de arroba no início do nome de usuário não é obrigatório. O login usando o endereço de e-mail não é possível no momento. Para a conta padrão Bluesky, o nome de domínio (.bsky.social) é opcional. Você também pode especificar um domínio que você mesmo configurou.
+- Para <password>, especifique a senha correspondente ao identificador (nome de usuário).
 
-If you omit either or both of `--handle` and `--password`, a prompt will appear on the screen allowing you to enter the omitted item.
+Se você omitir um ou ambos `--handle` e `--password`, um prompt aparecerá na tela permitindo que você insira o item omitido.
 
-Authentication also supports 2FA (two-factor authentication). If 2FA is enabled, you will be asked to enter the sign in code. An email with a sign in code will be sent to the email address registered in your account. Enter the sign in code in the email to complete the authentication.
+A autenticação também suporta 2FA (autenticação de dois fatores). Se o 2FA estiver ativado, você será solicitado a inserir o código de login. Um e-mail com um código de login será enviado para o endereço de e-mail cadastrado em sua conta. Digite o código de login no e-mail para concluir a autenticação.
 
 ## Logout (`logout`)
-Discards the session (login state).
+Descarta a sessão (estado de login).
 
 ```bsky logout```
 
-## Timeline display (`timeline`)
-Displays the timeline of the account you are logged in to (posts by yourself and users you follow, etc.).
+## Exibição da linha do tempo (`timeline`)
+Exibe a linha do tempo da conta em que você está conectado (postagens suas e dos usuários que você segue, etc.).
 
-```bsky timeline [--limit <maximum display count>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky timeline [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-- `--limit <maximum number of posts>` indicates the maximum number of posts to display. The specified number of posts may not always be displayed, such as deleted posts, etc., which are not displayed even if they are counted. You can specify a value from 1 to 100 (default is 50 if the `--limit` option is omitted).
-- `--next` instructs to display the continuation of the number of items displayed with the previous `timeline` command.
-- `--output-langs` instructs to display tha language information specified at the time of posting.
-- `--output-id` instructs to display internal identification information such as (AT-)URI and CID.
-- `--output-via` instructs to display the name of the client (app) used for the post, if the information exists in the post data (unofficial field `via`).
-- `--output-json` outputs in JSON format. This is the response content of the API `app.bsky.feed.getTimeline`. The `--output-langs`, `--output-id` and `--output-via` options are ignored.
+- `--limit <número máximo de postagens>` indica o número máximo de postagens a serem exibidas. O número especificado de postagens nem sempre pode ser exibido, como postagens excluídas, etc., que não são exibidas mesmo que sejam contadas. Você pode especificar um valor de 1 a 100 (o padrão é 50 se a opção `--limit` for omitida.).
+- `--next` instrui a exibir a continuação do número de itens exibidos com o comando `timeline` anterior.
+- `--output-langs` instrui a exibir as informações do idioma especificado no momento da postagem.
+- `--output-id` instrui a exibir informações de identificação interna, como (AT-)URI and CID.
+- `--output-via` instrui a exibir o nome do cliente (app) utilizado para a postagem, caso a informação exista nos dados da postagem (campo não oficial `via`).
+- `--output-json` saídas no formato JSON. Este é o conteúdo da resposta da API `app.bsky.feed.getTimeline`. As opções `--output-langs`, `--output-id` e `--output-via` são ignoradas.
 
-## Custom feed display (`feed`)
-Displays posts from the specified custom feed (feed generator).
+## Exibição de feed personalizada (`feed`)
+Exibe postagens do feed personalizado especificado (gerador de feed).
 
-```bsky feed --actor <handle or DID> --record-key <record key> [--limit <maximum display count>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky feed --actor <handle or DID> --record-key <record key> [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-```bsky feed --handle <handle> --record-key <record key> [--limit <maximum display count>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky feed --handle <handle> --record-key <record key> [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-```bsky feed --did <DID> --record-key <record key> [--limit <maximum display count>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky feed --did <DID> --record-key <record key> [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-```bsky [--url] <bsky.app feed URL> [--limit <maximum display count>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky [--url] <bsky.app feed URL> [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-- `--actor`, `--handle`, `--did` specify the user who created the custom feed (feed generator). The only difference between them is the type of handle and DID (internal ID that indicates the user) that can be specified.
-- `--record-key <record key>` is an identification string for the user creating the custom feed (feed generator). For example, a typical record key for bsky.app users is `whats-hot` (the one suggested as "Discover" when creating an account).
-- `[--url] <bsky.app feed URL>` specifies the URL to display the custom feed (feed generator) in the Bluesky official client. Generally, the format is as follows.
+- `--actor`, `--handle`, `--did` especifique o usuário que criou o feed personalizado (gerador de feed). A única diferença entre eles é o tipo de identificador e DID (ID interno que indica o usuário) que pode ser especificado.
+- `--record-key <record key>` é uma string de identificação para o usuário que cria o feed personalizado (gerador de feed). Por exemplo, uma chave de registro típica para usuários do bsky.app é `whats-hot` (aquela sugerida como "Discover" ao criar uma conta).
+- `[--url] <bsky.app feed URL>` especifica o URL para exibir o feed personalizado (gerador de feed) no cliente oficial Bluesky. Geralmente, o formato é o seguinte.
   - `https://bsky.app/profile/<handle or DID>/feed/<record key>`
   - For example, the feed URL for bsky.app user's `whats-hot` record key is as follows:
   - `https://bsky.app/profile/bsky.app/feed/whats-hot`
-- `--limit <maximum number of posts>` indicates the maximum number of posts to display. The specified number of posts may not always be displayed, such as deleted posts, etc., which are not displayed even if they are counted. You can specify a value from 1 to 100 (default is 50 if the `--limit` option is omitted).
-- `--next` instructs to display the continuation of the number of items displayed with the previous `feed` command.
-- `--output-langs` instructs to display tha language information specified at the time of posting.
-- `--output-id` instructs to display internal identification information such as (AT-)URI and CID.
-- `--output-via` instructs to display the name of the client (app) used for the post, if the information exists in the post data (unofficial field `via`).
-- `--output-json` outputs in JSON format. This is the response content of the API `app.bsky.feed.getFeed`. The `--output-langs`, `--output-id` and `--output-via` options are ignored.
+- `--limit <número máximo de postagens>` indica o número máximo de postagens a serem exibidas. O número especificado de postagens nem sempre pode ser exibido, como postagens excluídas, etc., que não são exibidas mesmo que sejam contadas. Você pode especificar um valor de 1 a 100 (o padrão é 50 se a opção `--limit` for omitida).
+- `--next` instrui a exibir a continuação do número de itens exibidos com o comando `feed` anterior.
+- `--output-langs` instrui a exibir as informações do idioma especificado no momento da postagem.
+- `--output-id` instrui a exibir informações de identificação interna, como (AT-)URI and CID.
+- `--output-via` instrui a exibir o nome do cliente (app) utilizado para a postagem, caso a informação exista nos dados da postagem (campo não oficial `via`).
+- `--output-json` outputs no formato JSON. Este é o conteúdo da resposta da API `app.bsky.feed.getFeed`. As opções `--output-langs`, `--output-id` e `--output-via` são ignoradas.
 
-## Specified user feed display (`author-feed`)
-Displays the feed (posts) of the specified user.
+## Exibição de feed de usuário especificado (`author-feed`)
+Exibe o feed (postagens) do usuário especificado.
 
-```bsky author-feed --actor <handle or DID> [--filter <filter>] [--limit <maximum display count>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky author-feed --actor <handle or DID> [--filter <filter>] [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-```bsky author-feed --handle <handle> [--filter <filter>] [--limit <maximum display count>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky author-feed --handle <handle> [--filter <filter>] [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-```bsky author-feed --did <DID> [--filter <filter>] [--limit <maximum display count>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky author-feed --did <DID> [--filter <filter>] [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-- `--actor`, `--handle`, `--did` specify the user who created the custom feed (feed generator). The only difference between them is the type of handle and DID (internal ID that indicates the user) that can be specified.
-- `--filter <filter>` indicates the type of posts to display. The following can be specified.
+- `--actor`, `--handle`, `--did` especifique o usuário que criou o feed personalizado (gerador de feed). A única diferença entre eles é o tipo de identificador e DID (ID interno que indica o usuário) que pode ser especificado.
+- `--filter <filter>` indica o tipo de postagens a serem exibidas. O seguinte pode ser especificado.
 
-| String specified in `<filter>` | Filter summary |
+| Sequência especificada em `<filter>` | Resumo do filtro |
 | --- | --- |
-| `posts-with-replies` | Displays posts with replies. This is the default if the `--filter` option is not specified. |
-| `posts-no-replies` | Displays posts that do not contain replies. |
-| `posts-with-media` | Displays posts that have attached (embedded) media such as images. |
-| `posts-and-author-threads` | Displays posts without replies and threads of only the specified user. |
+| `posts-with-replies` | Exibe postagens com respostas. Este é o padrão se a opção `--filter` não for especificada. |
+| `posts-no-replies` | Exibe postagens que não contêm respostas. |
+| `posts-with-media` | Exibe postagens que possuem mídia anexada (incorporada), como imagens. |
+| `posts-and-author-threads` | Exibe postagens sem respostas e tópicos apenas do usuário especificado. |
 
-- `--limit <maximum number of posts>` indicates the maximum number of posts to display. The specified number of posts may not always be displayed, such as deleted posts, etc., which are not displayed even if they are counted. You can specify a value from 1 to 100 (default is 50 if the `--limit` option is omitted).
-- `--next` instructs to display the continuation of the number of items displayed with the previous `author-feed` command.
-- `--output-langs` instructs to display tha language information specified at the time of posting.
-- `--output-id` instructs to display internal identification information such as (AT-)URI and CID.
-- `--output-via` instructs to display the name of the client (app) used for the post, if the information exists in the post data (unofficial field `via`).
-- `--output-json` outputs in JSON format. This is the response content of the API `app.bsky.feed.getAuthorFeed`. The `--output-langs`, `--output-id` and `--output-via` options are ignored.
+- `--limit <número máximo de postagens>` indica o número máximo de postagens a serem exibidas. O número especificado de postagens nem sempre pode ser exibido, como postagens excluídas, etc., que não são exibidas mesmo que sejam contadas. Você pode especificar um valor de 1 a 100 (o padrão é 50 se a opção `--limit` for omitida).
+- `--next` instrui a exibir a continuação do número de itens exibidos com o comando `author-feed` anterior.
+- `--output-langs` instrui a exibir as informações do idioma especificado no momento da postagem.
+- `--output-id` instrui a exibir informações de identificação interna, como (AT-)URI and CID.
+- `--output-via` instrui a exibir o nome do cliente (app) utilizado para a postagem, caso a informação exista nos dados da postagem (campo não oficial `via`).
+- `--output-json` saídas no formato JSON. Este é o conteúdo da resposta da API `app.bsky.feed.getAuthorFeed`. As opções `--output-langs`, `--output-id` e `--output-via` são ignoradas.
 
 ## Post (`post`)
-Make a post.
+Faça uma postagem.
 
-```bsky post [--text '<text>'] [--text-file '<path to text file>'] [--image<N> <path to image file> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
+```bsky post [--text '<text>'] [--text-file '<caminho para arquivo de texto>'] [--image<N> <caminho para o arquivo de imagem> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
-- `--text '<text>'` specifies the text to post. It is recommended to use single quotes to prevent spaces, newlines, and escaped characters from being interpreted by the shell.
-  - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--text-file '<path to text file>'` specifies the path of the file containing the text to be posted. Only a single file can be specified.
-  - Example: `--text-file '/path/to/a.txt'`
-  - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--image<N> <path to image file>` specifies the image to be attached to the post. Up to 4 can be specified.
-  - `<N>` specifies a number from 1 to 4. If omitted, it is the same as specifying 1. Specify it after `--image` without any spaces.
-- `--alt<N> '<alt text>'` specifies the ALT (alternative) text for the image. This is the description of the image provided for visually impaired and low vision people.
-  - `<N>` specifies a number from 1 to 4 that corresponds to the image specified in `--image<N>`. If omitted, it is the same as specifying 1. Specify it after `--alt` without any spaces.
-- `--linkcard-index <link index>` specifies the link URL to display in the link card when the text contains a link URL. If this option is omitted, it is assumed that `<link index>` is set to 1 (targeting the first link URL).
-  - `<link index>` specifies a number. Specify the appearance order number of multiple link URLs that exist in the text to generate a link card. If you specify 0, no link card will be generated.
-- `--url <display mode>` specifies how the URL contained in the post text is displayed. The following can be specified.
+- `--text '<text>'` especifica o texto a ser postado. Recomenda-se usar aspas simples para evitar que espaços, novas linhas e caracteres de escape sejam interpretados pelo shell.
+  - Se a entrada padrão (pipe/redirect) for especificada, esta opção será ignorada.
+- `--text-file '<caminho para arquivo de texto>'` especifica o caminho do arquivo que contém o texto a ser postado. Apenas um único arquivo pode ser especificado.
+  - Examplo: `--text-file '/path/to/a.txt'`
+  - Se a entrada padrão (pipe/redirect) for especificada, esta opção será ignorada.
+- `--image<N> <caminho para o arquivo de imagem>` especifica a imagem a ser anexada à postagem. Até 4 podem ser especificados.
+  - `<N>` especifica um número de 1 a 4. Se omitido, é o mesmo que especificar 1. Especifique após `--image` sem espaços.
+- `--alt<N> '<alt text>'` especifica o texto ALT (alternativo) da imagem. Esta é a descrição da imagem fornecida para pessoas com deficiência visual e baixa visão.
+  - `<N>` especifica um número de 1 a 4 que corresponde à imagem especificada em `--image<N>`. Se omitido, é o mesmo que especificar 1. Especifique após `--alt` sem espaços.
+- `--linkcard-index <link index>` especifica o URL do link a ser exibido no cartão de link quando o texto contém um URL de link. Se esta opção for omitida, será assumido que `<link index>` está definido como 1 (direcionando o primeiro URL do link).
+  - `<link index>` especifica um número. Especifique o número da ordem de aparência de vários URLs de link que existem no texto para gerar um cartão de link. Se você especificar 0, nenhum cartão de link será gerado.
+- `--url <display mode>` especifica como o URL contido no texto da postagem é exibido. O seguinte pode ser especificado.
 
-| String specified for `<display mode>` | URL display method |
+| String especificada para `<display mode>` | Método de exibição de URL |
 | --- | --- |
-| `omit-tail` | If the URL is longer than a certain length, it will be shortened by omitting the last part. This is the default if the `--url` option is not specified. |
-| `omit-middle` | If the URL is longer than a certain length, it will be shortened by omitting the middle part. |
-| `full` | Makes the URL as specified without shortening it. However, depending on the display client, it may be abbreviated. |
+| `omit-tail` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a última parte. Este é o padrão se a opção `--url` não for especificada. |
+| `omit-middle` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a parte do meio. |
+| `full` | Torna o URL conforme especificado sem encurtá-lo. No entanto, dependendo do cliente de exibição, pode ser abreviado. |
 
-- `--langs '<language code>[,...]'` specifies the language code (such as en or ja) included in the post. For multiple language codes, specify them as a comma-separated list.
-- `--preview` does not actually post, but only displays (previews) the content of the post for confirmation.
-- `--output-json` outputs in JSON format. This is the response content of the API `app.bsky.feed.getPosts`.
+- `--langs '<language code>[,...]'` especifica o código do idioma (como en , ja ou pt) incluído na postagem. Para códigos de vários idiomas, especifique-os como uma lista separada por vírgulas, 
+- `--preview` na verdade não publica, mas apenas exibe (visualiza) o conteúdo da postagem para confirmação.
+- `--output-json` saídas no formato JSON. Este é o conteúdo da resposta da API `app.bsky.feed.getPosts`.
 
-The post will be displayed as the execution result.
+A postagem será exibida como o resultado da execução.
 
-Only one of the `--text` option and the `--text-file` option can be specified.
+Apenas uma das opções `--text` e a opção `--text-file` podem ser especificadas.
 
-Text can be specified from standard input (pipe/redirect/interactive). If none of the `--text` option, `--text-file` option, and standard input (pipe/redirect) are specified, input will be interactive.
+O texto pode ser especificado a partir da entrada padrão (pipe/redirecionamento/interativo). Se nenhuma das opções `--text`, opção `--text-file` e entrada padrão (pipe/redirect) forem especificadas, a entrada será interativa.
 
-If you specify an image, a link card will not be generated even if a link URL exists in the text.
+Se você especificar uma imagem, um cartão de link não será gerado, mesmo que exista um URL de link no texto.
 
-Newlines at the end of text are ignored.
+Novas linhas no final do texto são ignoradas.
 
-## Multiple posts (`posts`)
-Make multiple posts. You can select thread posts, etc. Currently only text can be specified.
+## Várias postagens (`posts`)
+Faça várias postagens. Você pode selecionar postagens de tópicos, etc. Atualmente, apenas texto pode ser especificado.
 
-```bsky posts [--mode <multiple post mode>] [--text '<text>'] [--text-files '<file path>[:...]'] [--url <display mode>] [--langs '<language code>[,...]'] [--separator-prefix '<delimiter string>'] [--preview] [--output-json]```
+```bsky posts [--mode <multiple post mode>] [--text '<text>'] [--text-files '<Caminho do arquivo>[:...]'] [--url <display mode>] [--langs '<language code>[,...]'] [--separator-prefix '<string delimitadora>'] [--preview] [--output-json]```
 
-- `--mode <multiple post mode>` specifies the relationship between multiple posts. The following can be specified.
+- `--mode <multiple post mode>` especifica o relacionamento entre várias postagens. O seguinte pode ser especificado.
 
-| String specified for `<multiple post mode>` | Posting operation overview |
+| String especificada para `<multiple post mode>` | Visão geral da operação de lançamento |
 | --- | --- |
-| `thread` | Posts other than the first are replies to the **previous post**. This is the default if the `--mode` option is not specified. |
-| `sibling` | Posts other than the first post are replies to the **first post**. |
-| `independence` | All posts are independent posts and are not related to replies. |
+| `thread` | Postagens diferentes da primeira são respostas ao **previous post**. Este é o padrão se a opção `--mode` não for especificada. |
+| `sibling` | Postagens diferentes da primeira são respostas ao **first post**. |
+| `independence` | Todas as postagens são independentes e não estão relacionadas a respostas. |
 
-- `--text '<text>'` specifies the text to post. It is recommended to use single quotes to prevent spaces, newlines, and escaped characters from being interpreted by the shell.
-- `--text-files '<file path>[:...]'` specifies the path of the file containing the text to be posted. Specify multiple file paths by separating them with colons.
-  - Example: `--text-files '/path/to/a.txt:/path/to/b.txt'`
-- `--url <display mode>` specifies how the URL contained in the post text is displayed. The following can be specified.
+- `--text '<text>'` especifica o texto a ser postado. Recomenda-se usar aspas simples para evitar que espaços, novas linhas e caracteres de escape sejam interpretados pelo shell.
+- `--text-files '<file path>[:...]'` especifica o caminho do arquivo que contém o texto a ser postado. Especifique vários caminhos de arquivo separando-os com dois pontos.
+  - Exemplo: `--text-files '/path/to/a.txt:/path/to/b.txt'`
+- `--url <display mode>` especifica como o URL contido no texto da postagem é exibido. O seguinte pode ser especificado.
 
-| String specified for `<display mode>` | URL display method |
+| String especificada para `<display mode>` | Método de exibição de URL |
 | --- | --- |
-| `omit-tail` | If the URL is longer than a certain length, it will be shortened by omitting the last part. This is the default if the `--url` option is not specified. |
-| `omit-middle` | If the URL is longer than a certain length, it will be shortened by omitting the middle part. |
-| `full` | Makes the URL as specified without shortening it. However, depending on the display client, it may be abbreviated. |
+| `omit-tail` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a última parte. Este é o padrão se a opção `--url` não for especificada. |
+| `omit-middle` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a parte do meio. |
+| `full` | Torna o URL conforme especificado sem encurtá-lo. No entanto, dependendo do cliente de exibição, pode ser abreviado. |
 
 - `--langs '<language code>[,...]'` specifies the language code (such as en or ja) included in the post. For multiple language codes, specify them as a comma-separated list.
 - `--separator-prefix '<separator string>'` splits posts within a single specified text (`--text` option, a file specified by the `--text-files` option, or standard input) at lines starting with the specified `<separator string>`.
