@@ -438,11 +438,12 @@ Os seguintes valores podem ser especificados para `<subcommand>`.
 | meta | bsky meta informações de comando.<br>como caminho e configurações de personalização. |
 
 ### `session` subcommand
-```bsky info session [<display target option>]```
+```bsky info session [<opção de exibição de destino>]```
 
-By specifying the following display target options, you can display only the specified targets. If omitted, all targets will be displayed.
+Ao especificar as opções de destino de exibição a seguir, você poderá exibir somente os destinos especificados. 
+Se omitido, todos os alvos serão exibidos.
 
-| `<display target option>` | Display content |
+| `<opção de exibição do destino>` | Exibir conteúdo |
 | --- | --- |
 | `--all` | Show all targets. |
 | `--which` | Displays the session information storage file path. |
