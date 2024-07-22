@@ -129,43 +129,44 @@ Para especificar a conexão, use a opção `--profile` ou `-P` no comando. Vide 
 As informações da sessão são gerenciadas em unidades de `<nome de perfil>`, para que você possa alternar operações para várias contas alterando a especificação do perfil.
 
 ## Arquivos diferentes do grupo de arquivos fornecido
-In addition to the provided files to be deployed, generate and use the following files. If you no longer need this tool, you can delete it.
-- `$HOME/.bsky_sh_cli/` directory
-  - When you run this tool, it will generate this directory and some files under it. Files such as the session information management file and debug information file (when the debug function is enabled) are stored.
-- `$HOME/.bsky_sh_cli_rc` file
-  - A file that describes settings to customize this tool. Not created by default. The `.bsky_sh_cli_rc.sample` file included in the provided files is a sample. If you want to customize this tool, rename this file, deploy it to your `$HOME` directory, and configure it.
-- Create a file under the `/tmp/` directory
-  - Use the /tmp/ directory (depend on system configuration) as a temporary file creation directory for attaching image files, etc.
+Além dos arquivos fornecidos para serem implementados, gere e use os arquivos a seguir. Se você não precisar mais desta ferramenta, poderá excluí-la.
+- `$HOME/.bsky_sh_cli/` diretório
+  - Quando você executa esta ferramenta, ela irá gerar este diretório e alguns arquivos nele. Arquivos como o arquivo de gerenciamento de informações de sessão e o arquivo de informações de depuração (quando a função de depuração está habilitada) são armazenados.
+- `$HOME/.bsky_sh_cli_rc` arquivo.
+  - Um arquivo que descreve as configurações para personalizar esta ferramenta. Não criado por padrão. O `.bsky_sh_cli_rc.sample` arquivo incluído nos arquivos fornecidos é uma amostra. Se você quiser personalizar esta ferramenta, renomeie este arquivo, implante-o em seu 
+ diretório `$HOME` , e configure o que desejar.
+- Crie um arquivo sob o diretório `/tmp/` 
+  - Use o diretório /tmp/ (depende da configuração do sistema) como um diretório de criação de arquivo temporário para anexar arquivos de imagem, etc.
 
-## Required tools
-This tool uses the following tools in addition to general Unix-like tools used in shell scripts.
+## Ferramentas necessárias
+Esta aplicação usa as seguintes ferramentas, além de ferramentas gerais do tipo Unix usadas em scripts de shell.
 
-We would like to thank everyone who provides and maintains the execution environment and tools.
+Gostaríamos de agradecer a todos que fornecem e mantêm o ambiente e as ferramentas de execução.
 
 - curl
 - file (libmagic)
-  - Only when using images
+  - Somente ao usar imagens
 - jq
 - sed (GNU sed)
 
-## API wrapper script
-In the `lib/api/` directory of the provided files, there are files with names starting with `app.`, `com.`, etc. This is a wrapper script that calls Bluesky and AT Protocol APIs.
+## Script de wrapper para a API
+No diretório `lib/api/` com os arquivos fornecidos, existem arquivos com nomes começando com `app.`, `com.`, etc. Este é um script wrapper que chama APIs Bluesky e AT Protocol.
 
-By running these files, you can directly call Bluesky and AT Protocol APIs and get the response as standard output.
+Ao executar esses arquivos, você pode chamar diretamente as APIs Bluesky e AT Protocol e obter a resposta da saída em sua tela padrão.
 
-Execution permission is not given by default, so start it with `sh <API file name>` or give execution permission to the file.
+A permissão de execução não é dada por padrão, então comece com `sh <API node do arquivo>` ou dê permissão de execução ao arquivo.
 
-Connection information (authentication information/session information) is saved in the same session management file as the bsky command and is automatically shared between APIs.
+As informações de conexão (informações de autenticação/informações de sessão) são salvas no mesmo arquivo de gerenciamento de sessão que o comando bsky e são automaticamente compartilhadas entre APIs.
 
-It is currently under development, and we will expand the compatible API in the future.
+Atualmente está em desenvolvimento e expandiremos a API compatível no futuro.
 
 > [!NOTE]
-> - The API file `com.atproto.server.createSession` saves the JWT returned after successful authentication in the session management file, and most other APIs retrieve the JWT from the session management file and use it for authentication. The session management file is `$HOME/.bsky_sh_cli/_bsky_sh_cli_session` by default, and `$HOME/.bsky_sh_cli/<profile name>_session` when a profile is specified.
-> - Session will not be updated automatically. If the API execution result output is an `ExpiredToken` error, please update the session using the following method.
->   - Specify the value of `SESSION_REFRESH_JWT` in the session management file as a parameter of the API file `com.atproto.server.refreshSession` and execute.
->   - Execute any bsky command
-> - There is no API file parameter that specifies the profile. Please specify it using the shell variable `BSKYSHCLI_PROFILE` during execution.
->    - ```BSKYSHCLI_PROFILE=<profile name> sh <API file name>```
+> - O arquivo da API `com.atproto.server.createSession` salva o JWT retornado após a autenticação bem-sucedida no arquivo de gerenciamento de sessão, e a maioria das outras APIs recupera o JWT do arquivo de gerenciamento de sessão e o usa para autenticação. O arquivo de gerenciamento de sessão é `$HOME/.bsky_sh_cli/_bsky_sh_cli_session` por padrão, e `$HOME/.bsky_sh_cli/<nome do perfil>_session` quando um perfil é especificado.
+> - A sessão não será atualizada automaticamente. Se a saída do resultado da execução da API for um `ExpiredToken` error, atualize a sessão usando o seguinte método.
+>   - Especifique o valor de `SESSION_REFRESH_JWT` no arquivo de gerenciamento de sessão como parâmetro do arquivo API `com.atproto.server.refreshSession` e execute.
+>   - Execute qualquer comando bsky
+> - Não há nenhum parâmetro de arquivo API que especifique o perfil. Especifique-o usando a variável shell `BSKYSHCLI_PROFILE` durante a execução.
+>    - ```BSKYSHCLI_PROFILE=<nome do profile> sh <nome da API>```
 
 ## Disclaimer
 > [!WARNING]
