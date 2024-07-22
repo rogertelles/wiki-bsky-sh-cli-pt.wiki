@@ -270,15 +270,15 @@ Novas linhas no final do texto são ignoradas.
 ## Responder (`reply`)
 Responder à postagem especificada.
 
-```bsky reply --index <index> [--text '<text>'] [--text-file '<path to text file>'] [--image<N> <path to image file> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
+```bsky reply --index <index> [--text '<text>'] [--text-file '<caminho para arquivo de texto>''] [--image<N> <path to image file> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
-```bsky reply --uri <AT-URI> --cid <CID> [--text '<text>'] [--text-file '<path to text file>'] [--image<N> <path to image file> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
+```bsky reply --uri <AT-URI> --cid <CID> [--text '<text>'] [--text-file '<caminho para arquivo de texto>''] [--image<N> <path to image file> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
-- `--index <index>` specifies the value of `[ViewIndex:<index>]` that is displayed at the beginning of posts displayed using `timeline` or `feed` commands, etc. This will indicate the post to which you are replying.
--  `--uri <AT-URI> and --cid <CID>` specify the value that will be displayed (`[uri:<AT-URI>]`, `[cid:<CID>]`) when the --output-id option is specified with the timeline or feed command. This will indicate the post to which you are replying.
-- `--text '<text>'` specifies the text to post. It is recommended to use single quotes to prevent spaces, newlines, and escaped characters from being interpreted by the shell.
-  - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--text-file '<path to text file>'` specifies the path of the file containing the text to be posted. Only a single file can be specified.
+- `--index <index>` especifica o valor de `[ViewIndex:<index>]` que é exibido no início das postagens exibidas usando os comandos `timeline` ou `feed`, etc. Isso indicará a postagem à qual você está respondendo.
+-  `--uri <AT-URI> e --cid <CID>` especifique o valor que será exibido (`[uri:<AT-URI>]`, `[cid:<CID>]`) quando a opção `--output-id` é especificada com a linha do tempo ou comando de feed. Isso indicará a postagem à qual você está respondendo.
+- `--text '<text>'` especifica o texto a ser postado. Recomenda-se usar aspas simples para evitar que espaços, novas linhas e caracteres de escape sejam interpretados pelo shell.
+  - Se a entrada padrão (pipe/redirect) for especificada, esta opção será ignorada.
+- `--text-file '<caminho para arquivo de texto>''` specifies the path of the file containing the text to be posted. Only a single file can be specified.
   - Example: `--text-file '/path/to/a.txt'`
   - If standard input (pipe/redirect) is specified, this option is ignored.
 - `--image<N> <caminho para o arquivo de imagem>` specifies the image to be attached to the post. Up to 4 can be specified.
@@ -331,15 +331,15 @@ As the execution result, the post to be reposted and the repost uri (AT-URI) wil
 ## Quote post (`quote`)
 Quoting and posting the specified post.
 
-```bsky quote --index <index> [--text '<text>'] [--text-file '<path to text file>'] [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
+```bsky quote --index <index> [--text '<text>'] [--text-file '<caminho para arquivo de texto>''] [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
-```bsky quote --uri <AT-URI> --cid <CID> [--text '<text>'] [--text-file '<path to text file>'] [--image<N> <caminho para o arquivo de imagem> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
+```bsky quote --uri <AT-URI> --cid <CID> [--text '<text>'] [--text-file '<caminho para arquivo de texto>''] [--image<N> <caminho para o arquivo de imagem> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
 - `--index <index>` specifies the value of `[ViewIndex:<index>]` that is displayed at the beginning of posts displayed using `timeline` or `feed` commands, etc. This indicates the post to quote.
 -  `--uri <AT-URI> and --cid <CID>` specify the value that will be displayed (`[uri:<AT-URI>]`, `[cid:<CID>]`) when the --output-id option is specified with the timeline or feed command. This indicates the post to quote.
 - `--text '<text>'` specifies the text to post. It is recommended to use single quotes to prevent spaces, newlines, and escaped characters from being interpreted by the shell.
   - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--text-file '<path to text file>'` specifies the path of the file containing the text to be posted. Only a single file can be specified.
+- `--text-file '<caminho para arquivo de texto>''` specifies the path of the file containing the text to be posted. Only a single file can be specified.
   - Example: `--text-file '/path/to/a.txt'`
   - If standard input (pipe/redirect) is specified, this option is ignored.
 - `--image<N> <caminho para o arquivo de imagem>` specifies the image to be attached to the post. Up to 4 can be specified.
