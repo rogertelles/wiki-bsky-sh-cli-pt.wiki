@@ -44,29 +44,29 @@ A menos que configurado de outra forma, assume-se que os diretórios **`bin`** e
 Além disso, as ferramentas estão listadas em [Ferramentas necessárias](#required-tools) e devem ser executáveis.
 
 ## Tutorial
-### Login (Sign in)
-First, log in (sign in) to Bluesky.
+### Login (Entrar)
+Primeiro, (faça login) em Bluesky.
 
 ```bsky login --handle <handle> --password <password>```
 
-For `<handle>`, specify the username of the Bluesky account you are using. The at sign at the beginning of the username is not required. Login using email address is not possible at this time.
+Para `<handle>`, especifique o nome de usuário da conta Bluesky que você está usando. O sinal de arroba (@) no início do nome de usuário não é obrigatório. O login usando o endereço de e-mail não é possível no momento.
 
-`<password>` specifies the password corresponding to the handle (user name).
-If you omit `--handle` and/or `--password`, an on-screen prompt will appear allowing you to enter what you omitted.
+`<password>` especifica a senha correspondente ao identificador (nome do usuário).
+Se você omitir `--handle` e/ou `--password`, um prompt na tela aparecerá permitindo que você insira o que omitiu.
 
-### Timeline display
-When you run the command line below, a timeline of up to 50 posts will be displayed.
+### Exibição da linha do tempo
+Quando você executa a linha de comando abaixo, a sua timeline com até 50 postagens serão exibidas.
 
 ```bsky timeline```
 
-One post will be displayed in the following format.
+Uma postagem será exibida no seguinte formato.
 ```
 [ViewIndex:<number>]
 <Poster's user display name>  @<Poster's handle>  <Post date and time>
 <Post content>
 Reply:<Number of replies> Repost:<Number of reposts> Like:<Number of Likes>
 ```
-The number displayed in the first `ViewIndex` is used to specify the target post as a parameter for commands that like or reply to posts.
+IMPORTANTE: O número exibido no primeiro `ViewIndex` é usado para especificar a postagem de destino como parâmetro para comandos que gostam/curtir ou respondem a postagens.
 
 ### Post
 You can post by running the command line below.
