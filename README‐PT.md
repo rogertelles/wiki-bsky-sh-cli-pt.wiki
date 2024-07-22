@@ -1,7 +1,9 @@
 # Em andamento a tradução
 
-(The content is almost the same as the repository README. Differences may occur due to maintenance reasons.)
-# Bluesky in the shell
+(O conteúdo é _**quase**_ igual ao do repositório README. Podem ocorrer diferenças por motivos de manutenção.)
+
+# Bluesky em shell sh
+
 Bluesky CLI (Command Line Interface) implementation in shell script
 
 <img src="https://github.com/bills-appworks/bsky-sh-cli/wiki/images/README-sample.png" width="100%">
