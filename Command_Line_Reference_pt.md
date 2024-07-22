@@ -16,75 +16,75 @@ Partes incluídas usando-se `[]` significa que eles podem ser omitidos. Por exem
 
 `<parâmetros>` são opções que controlam o comportamento do `<comando>`. Para mais detalhes veja em [Referência de comandos](#reference-by-command).
 
-# Global options
-## Specifying the profile (`-P`, `--profile`)
-Specify the profile targeted by the bsky command (= the name that identifies the account for which the command is executed). It can be used even if it is not specified. If you specify a profile, the account that logged in with that profile specified will be targeted.
+# Opções globais
+## Especificando o perfil (`-P`, `--profile`)
+Especifique o perfil alvo do comando bsky (= o nome que identifica a conta para a qual o comando é executado). Pode ser usado mesmo que não seja especificado. Se você especificar um perfil, a conta que efetuou login com esse perfil especificado será direcionada.
 
 > [!TIP]
 > ```
 > bsky login --handle A
 > bsky --profile B login --handle B
 > bsky --profile C login --handle C
-> bsky timeline  # <- Display the timeline of account (handle) A
-> bsky --profile B timeline  # <- Display the timeline of account (handle) B
-> bsky --profile C timeline  # <- Display the timeline of account (handle) C
+> bsky timeline  # <- Exibir a linha do tempo da conta (handle) A
+> bsky --profile B timeline  # <- Exibir a linha do tempo da conta (handle) B
+> bsky --profile C timeline  # <- Exibir a linha do tempo da conta (handle) C
 > ```
 
-The format of the option part is as follows:
+O formato da parte da opção é o seguinte:
 
-```-P <profile name>```
+```-P <Nome do perfil>```
 
-or
+ou
 
-```--profile <profile name>```
+```--profile <Nome do Perfil>```
 
-`<profile name>` specifies any character string that meets the following conditions. Can be the same as or different from the handle name.
+`<nome do Perfil>` especifica qualquer sequência de caracteres que atenda às condições a seguir. Pode ser igual ou diferente do nome do identificador.
 
-- The first character is alphanumeric character.
-- The second and subsequent characters are alphanumeric characters, . (period), _ (underscore), - (hyphen).
+- O primeiro caractere é um caractere alfanumérico.
+- O segundo caractere e os subsequentes são caracteres alfanuméricos, . (period), _ (underscore), - (hyphen).
 
-## Force session refresh (`--session-refresh`)
-In order to manage the session (login status) with the Bluesky server, information identifying the session is exchanged with the Bluesky server. This information is updated periodically for security reasons. Therefore, if you use the bsky command to connect to the Bluesky server using expired session identification information, an expired error will occur. The bsky command detects expiration errors and automatically updates session identification information.
+## Forçar atualização da sessão (`--session-refresh`)
+Para gerir a sessão (estado de login) com o servidor Bluesky, são trocadas informações que identificam a sessão com o servidor Bluesky. Estas informações são atualizadas periodicamente por motivos de segurança. Portanto, se você usar o comando bsky para conectar-se ao servidor Bluesky usando informações de identificação de sessão expirada, ocorrerá um erro de expiração. O comando bsky detecta erros de expiração e atualiza automaticamente as informações de identificação da sessão.
 
-If you are unable to connect to the Bluesky server for some reason due to session information, specifying this option will force an update, which may resolve the issue. However, please use it only when a problem occurs and do not specify it unnecessarily.
+Se você não conseguir se conectar ao servidor Bluesky por algum motivo devido às informações da sessão, especificar esta opção forçará uma atualização, o que pode resolver o problema. No entanto, use-o somente quando ocorrer um problema e não o especifique desnecessariamente.
 
-The format of the option part is as follows:
+O formato da parte da opção é o seguinte:
 
 ```--session-refresh```
 
-## Version information display
-Displays version information of the bsky command. If this option is specified, other options and commands are ignored.
+## Exibição de informações de versão
+Exibe informações de versão do comando bsky. Se esta opção for especificada, outras opções e comandos serão ignorados.
 
-The format of the option part is as follows:
+O formato da parte da opção é o seguinte:
 
 ```--version```
 
-# Command
-Below is a list of commands as of the time this document was created/updated. Please note that there may be differences from the actual situation due to maintenance reasons.
+# Comando
+Abaixo está uma lista de comandos no momento em que este documento foi criado/atualizado. Observe que pode haver diferenças em relação à situação real devido a razões de manutenção.
 
-You can display help for each command by specifying help next to each command as shown below.
+Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada comando, conforme mostrado abaixo.
 
-```bsky <command> help```
+```bsky <comando> help```
 
-| Command name | Overview | Reference by command |
+| Nome do comando | Visão geral | Referência por comando |
 | --- | --- | --- |
-| `login` | Establishes a session with the specified account (handle). | [Login (`login`)](#login-login) |
-| `logout` | Discards the current session. | [Logout (`logout`)](#logout-logout) |
-| `timeline` | Displays your own account's timeline. | [Timeline display (`timeline`)](#timeline-display-timeline) |
-| `feed` | Displays a custom feed (feed generator). | [Custom feed display (`feed`)](#custom-feed-display-feed) |
-| `author-feed` | Displays the specified user's feed (posts). | [Specified user feed display (`author-feed`)](#specified-user-feed-display-author-feed) |
-| `post` | Posts a post (currently text only). | [Post (`post`)](#post-post) |
-| `posts` | Make multiple posts (thread posts, etc.). | [Multiple posts (posts) (`posts`)](#Multiple posts posts) |
-| `reply` | Reply to the specified post. | [Reply (`reply`)](#reply-reply) |
-| `repost` | Repost (share to followers) the specified post. | [Repost (`repost`)](#repost-repost) |
-| `quote` | Quoting the specified post and posting it (currently text only). | [Quote post (`quote`)](#quote-post-quote) |
-| `like` | Like the specified post. | [Like (`like`)](#like-like) |
-| `thread` | Displays the thread (reply relationship) regarding the specified post. | [Displaying threads (reply-related posts) (`thread`)](#displaying-threads-reply-related-posts-thread) |
-| `profile` | Displays the specified user's profile. | [Profile display (`profile`)](#profile-display-profile) |
-| `info` | Displays information related to the bsky command. | [Displaying bsky command related information (`info`)](#displaying-bsky-command-related-information-info) |
-| `size` | Displays the number of characters in the specified text. | [Size display (`size`)](#size-display-size) |
-| `help` | Display help information for a list of commands. | [Command list help display (`help`)](#command-list-help-display-help) |
-| `version` | Displays version information for the bsky command. | [bsky command version number display (`version`)](#bsky-command-version-number-display-version) |
+| `login` | Estabelece uma sessão com a conta especificada (handle). | [Login (`login`)](#login-login) |
+| `logout` | Descarta a sessão atual. | [Logout (`logout`)](#logout-logout) |
+| `timeline` | Exibe a linha do tempo da sua própria conta. | [Mostra Timeline (`timeline`)](#timeline-display-timeline) |
+| `feed` | Exibe um feed personalizado (gerador de feed). | [Exibição de feed personalizado (`feed`)](#custom-feed-display-feed) |
+| `author-feed` | Exibe o feed do usuário especificado (posts). | [Exibição de feed de usuário especificado (`author-feed`)](#specified-user-feed-display-author-feed) |
+| `post` | Posts um post (atualmente apenas texto). | [Post (`post`)](#post-post) |
+| `posts` | Faça várias postagens (thread posts, etc.). | [Várias postagens (posts) (`posts`)](#Multiple posts posts) |
+| `reply` | Responder à postagem especificada. | [Responder (`reply`)](#reply-reply) |
+| `repost` | Reposte (compartilhe com os seguidores) a postagem especificada. | [Repost (`repost`)](#repost-repost) |
+| `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Quote post (`quote`)](#quote-post-quote) |
+| `like` | Curtir a postagem especificada. | [Curtir (`like`)](#like-like) |
+| `thread` | Exibe o tópico (relacionamento de resposta) referente à postagem especificada. | [Exibindo tópicos (reply-related posts) (`thread`)](#displaying-threads-reply-related-posts-thread) |
+| `profile` | Exibe o perfil do usuário especificado. | [Exibição de perfil (`profile`)](#profile-display-profile) |
+| `info` | Exibe informações relacionadas ao comando bsky. | [Exibindo informações relacionadas ao comando bsky (`info`)](#displaying-bsky-command-related-information-info) |
+| `size` | Exibe o número de caracteres no texto especificado. | [Exibição de tamanho (`size`)](#size-display-size) |
+| `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#command-list-help-display-help) |
+| `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#bsky-command-version-number-display-version) |
 
 # Reference by command
 Details for each command outlined in [Command](#command) are provided below.
