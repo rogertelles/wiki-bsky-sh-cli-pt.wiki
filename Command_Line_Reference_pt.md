@@ -3,10 +3,9 @@
 
 | `tag` | Mini-dica |
 | --- | --- |
-
-|* `<>` | Não deve ser omitido |
-|* `[]` | parâmetro opcional   |
-|* `...`| Múltiplas ocorrências na mesma linha. | 
+| `<>` | Não deve ser omitido |
+| `[]` | parâmetro opcional   |
+| `...`| Múltiplas ocorrências na mesma linha. | 
 
 ### Detalhando
 
