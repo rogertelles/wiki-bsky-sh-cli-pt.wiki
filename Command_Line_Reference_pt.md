@@ -1,4 +1,4 @@
-Command-Line-Reference-pt 
+Command_Line_Reference_pt 
 
 # Format of this document
 The part enclosed in `<>` means to specify the corresponding string. For example, `<password>` is intended to be used to enter a password string in its place.
