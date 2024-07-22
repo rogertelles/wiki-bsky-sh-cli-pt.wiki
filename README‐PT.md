@@ -23,17 +23,17 @@ Você pode instalar (Copiando arquivos, editando o script de login para definir 
 
 Se você instala como superusuário (sudo ou root user), ele será configurado para uso por todos os usuários. Se você instalá-lo como usuário normal, ele será configurado para que só possa ser usado pelo usuário que o instalou. 
 
-Execution example:
+Exemplo de execução:
 ```
-# Install as super user
+# Instalando como superusuário
 sudo ./install.sh
 ```
 ```
-# Installation as a general user
+# Instalando como user normal/geral
 ./install.sh
 ```
 
-For details, please refer to [Installation document](INSTALL.md).
+Para obter mais detalhes, consulte [Documento de instalação](INSTALL.md).
 
 There is a file called `bsky` under the `bin` subdirectory of the installation destination, and this is the startup command.
 
