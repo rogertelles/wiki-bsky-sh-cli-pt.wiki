@@ -80,30 +80,30 @@ Você pode responder à postagem exibida executando a linha de comando abaixo.
 
 ```bsky reply --index <number> --text '<Texto de conteúdo da resposta>'```
 
-Como o valor da opção `--index` , especifique o número do  **ViewIndex** da postagem exibida pelo comando da linha do tempo anteriormente como destino da resposta.
+Use o parâmetro `--index` e o valor da opção. Você pega este valor do número no **ViewIndex** da postagem exibida pelo comando da linha do tempo anteriormente como destino da sua resposta.
 
-### Other features
-This tool is still under development, but several other features have been implemented.
+### Outras características
+Esta ferramenta ainda está em desenvolvimento, mas vários outros recursos foram implementados.
 
-The general command line format for this tool is as follows:
+O formato geral da linha de comando para esta ferramenta é o seguinte:
 
-```bsky <options> <command> <parameters>```
+```bsky <opções> <comando> <parâmetros>```
 
-In the tutorials so far, we have not specified `<options>`, but have specified `<command>` such as `login`/`timeline`/`post` and some `<parameters>`.
+Nos tutoriais até agora, não especificamos `<opções>`, mas especificamos o `<comando>` como `login`/`timeline`/`post` e alguns `<parâmetros>`.
 
-You can display help for the `<command>` list using the command line below.
+Você pode exibir a ajuda(help) do `<commando>` executando a linha de comando abaixo.
 
 ```bsky help```
 
-Help for each `<command>` can be displayed with the command line below.
+A ajuda para cada `<comando>` pode ser exibida com a linha de comando abaixo.
 
-```bsky <command> help```
+```bsky <comando> help```
 
-For example, to get help for the `post` command, run it as follows:
+Por exemplo, para obter ajuda para o comando `post`, execute-o da seguinte forma:
 
 ```bsky post help```
 
-Please also refer to the [Command Line Reference](https://github.com/bills-appworks/bsky-sh-cli/wiki/Command-Line-Reference) on [Wiki](https://github.com/bills-appworks/bsky-sh-cli/wiki).
+Consulte também o [Command Line Reference](https://github.com/bills-appworks/bsky-sh-cli/wiki/Command-Line-Reference) no [Wiki](https://github.com/bills-appworks/bsky-sh-cli/wiki).
 
 ## Summary of what you can (and cannot) do at the moment
 - What you can do
