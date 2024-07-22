@@ -5,6 +5,8 @@
 * `[]` parâmetro opcional 
 * `...` Múltiplas ocorrências na mesma linha. 
 
+### Detalhando
+
 A parte usando maior e menor tag encerrada `<>` significa que precisa especificar uma string correspondente. 
 Não deve ser omitido. 
 
