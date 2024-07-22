@@ -69,18 +69,18 @@ Reply:<Number of replies> Repost:<Number of reposts> Like:<Number of Likes>
 IMPORTANTE: O número exibido no primeiro `ViewIndex` é usado para especificar a postagem de destino como parâmetro para comandos que gostam/curtir ou respondem a postagens.
 
 ### Post
-You can post by running the command line below.
+Você pode postar executando a linha de comando abaixo.
 
-```bsky post --text '<Post content text>'```
+```bsky post --text '<Postar o conteúdo do texto>'```
 
-The image can be specified as a local file using the `--image` option. Only the URL of the image will be displayed on the timeline etc.
+A imagem pode ser especificada usando um arquivo local e passando a opção `--image` . Apenas o URL da imagem será exibido na linha do tempo, etc...
 
 ### Reply
-You can reply to the displayed post by executing the command line below.
+Você pode responder à postagem exibida executando a linha de comando abaixo.
 
-```bsky reply --index <number> --text '<Reply content text>'```
+```bsky reply --index <number> --text '<Texto de conteúdo da resposta>'```
 
-As the value of the `--index` option, specify the ViewIndex number of the post displayed by the timeline command earlier as the reply destination.
+Como o valor da opção `--index` , especifique o número do  **ViewIndex** da postagem exibida pelo comando da linha do tempo anteriormente como destino da resposta.
 
 ### Other features
 This tool is still under development, but several other features have been implemented.
