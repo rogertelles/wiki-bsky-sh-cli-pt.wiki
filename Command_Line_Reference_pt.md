@@ -29,7 +29,7 @@ Por exemplo, `[--password <password>]` significa que o `--password` é uma opç�
 
 `<parâmetros>` são opções que controlam o comportamento do `<comando>`. Para mais detalhes veja em [Referência de comandos](#reference-by-command).
 
-# Opções globais
+# Opções globais :globe_with_meridians:
 ## Especificando o perfil (`-P`, `--profile`)
 Especifique o perfil alvo do comando bsky (= o nome que identifica a conta para a qual o comando é executado). Pode ser usado mesmo que não seja especificado. Se você especificar um perfil, a conta que efetuou login com esse perfil especificado será direcionada.
 
