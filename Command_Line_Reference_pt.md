@@ -1,21 +1,20 @@
-Command_Line_Reference_pt 
 
-# Format of this document
-The part enclosed in `<>` means to specify the corresponding string. For example, `<password>` is intended to be used to enter a password string in its place.
+# Formato deste documento
+A parte usando maior e menor tag encerrada `<>` significa que precisa especificar uma string correspondente. Não deve ser omitido. Por exemplo, `<password>` destina-se a ser usado para inserir uma sequência de caracteres para a senha em seu lugar.
 
-Parts enclosed in `[]` mean they can be omitted. For example, `[--password <password>]` is intended to mean that the `--password` option and entering the password string are optional.
+Partes incluídas usando-se `[]` significa que eles podem ser omitidos. Por exemplo, `[--password <password>]` significa que o `--password` é uma opção opcional e a string pode ser omitida.
 
-`...` means that the part before it can be specified multiple times.
+`...` significa que a parte anterior pode ser especificada várias vezes.
 
-# General format
+# Formato geral
 
-```bsky [<global options>] <command> [<parameters>]```
+```bsky [<opções globais>] <comando> [<parâmetros>]```
 
-`<global options>` are options that control the general behavior of the bsky command. See [Global options](#global-options) for details.
+`<opções globais>` são opções que controlam o comportamento geral do comando bsky. Veja em [Opções globais](#global-options) para detalhes.
 
-`<command>` specifies the function that the bsky command performs. See the [Reference by command](#reference-by-command) for details. Currently, most commands require a session to be established using the login command.
+`<comando>` especifica a função que o comando bsky executa. Veja em [Referência de comandos](#reference-by-command) para detalhes. Atualmente, a maioria dos comandos exige que uma sessão seja estabelecida usando o comando login.
 
-`<parameters>` are options that controls the behavior of `<command>`. For details, see [Reference by command](#reference-by-command).
+`<parâmetros>` são opções que controlam o comportamento do `<comando>`. Para mais detalhes veja em [Referência de comandos](#reference-by-command).
 
 # Global options
 ## Specifying the profile (`-P`, `--profile`)
