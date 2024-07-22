@@ -3,7 +3,8 @@
 A parte usando maior e menor tag encerrada `<>` significa que precisa especificar uma string correspondente. 
 Não deve ser omitido. Por exemplo, `<password>` destina-se a ser usado para inserir uma sequência de caracteres para a senha em seu lugar.
 
-Partes incluídas usando-se `[]` significa que eles podem ser omitidos. Por exemplo, `[--password <password>]` significa que o `--password` é uma opção opcional e a string pode ser omitida.
+Partes incluídas usando-se `[]` significa que eles podem ser omitidos. 
+Por exemplo, `[--password <password>]` significa que o `--password` é uma opção opcional e a string pode ser omitida.
 
 `...` significa que a parte anterior pode ser especificada várias vezes.
 
