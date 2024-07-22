@@ -103,32 +103,32 @@ Por exemplo, para obter ajuda para o comando `post`, execute-o da seguinte forma
 
 ```bsky post help```
 
-Consulte também o [Referência da linha de comando](https://github.com/rogertelles/wiki-bsky-sh-cli-pt/wiki/Command_Line_Reference_pt) no [Wiki](https://github.com/rogertelles/wiki-bsky-sh-cli-pt/wiki).
+Consulte também a [Referência da linha de comando](https://github.com/rogertelles/wiki-bsky-sh-cli-pt/wiki/Command_Line_Reference_pt) no [Wiki](https://github.com/rogertelles/wiki-bsky-sh-cli-pt/wiki).
 
-## Summary of what you can (and cannot) do at the moment
-- What you can do
-  - Login/logout (creation/deletion of session information (login connection information))
-    - It supports 2FA
-  - Display of timeline and custom feed (feed generator)
+## Resumo do que você pode (e não pode) fazer no momento
+- O que você pode fazer
+  - Login/logout (criação/exclusão de informações da sessão (informações de conexão de login))
+    - Ele suporta 2FA
+  - Exibição da linha do tempo e feed personalizado (gerador de alimentação/feed)
   - Post
-  - Reply to post/Reost/Quoted Repost/Like
-  - Specified user profile display and feed display
-- Things impossible
-  - Displaying images (only display URL)
-  - Hide mute and block targets
-  - Execution of commands and APIs that do not require authentication when not logged in
-  - Many other functions
+  - Responder um post/Repost/Quoted Repost/Like
+  - Exibição de perfil de usuário especificado e exibição de feed do user escolhido.
+- Coisas impossíveis
+  - Exibir imagens (apenas exibir URL) *Por enquanto*
+  - Ocultar alvos mudos e bloqueados
+  - Execução de comandos e APIs que não necessitam de autenticação quando não estiver logado
+  - Muitas outras funções
 
 ## Profile
-Multiple pieces of session information can be held at the same time. In other words, when using multiple accounts, you can connect to other accounts (login and other operations) without logging out of the currently connected account.
+Várias informações da sessão podem ser mantidas ao mesmo tempo. Em outras palavras, ao usar várias contas, você pode conectar-se a outras contas (login e outras operações) sem sair da conta atualmente conectada.
 
-To specify the connection, specify the `--profile` or `-P` option in the command.
+Para especificar a conexão, use a opção `--profile` ou `-P` no comando. Vide abaixo.
 
-```bsky --profile <profile name> <command> <parameters>```
+```bsky --profile <nome do perfil> <comando> <parâmetros>```
 
-Session information is managed in units of `<profile name>`, so you can switch operations for multiple accounts by switching the profile specification.
+As informações da sessão são gerenciadas em unidades de `<nome de perfil>`, para que você possa alternar operações para várias contas alterando a especificação do perfil.
 
-## Files other than the provided file group
+## Arquivos diferentes do grupo de arquivos fornecido
 In addition to the provided files to be deployed, generate and use the following files. If you no longer need this tool, you can delete it.
 - `$HOME/.bsky_sh_cli/` directory
   - When you run this tool, it will generate this directory and some files under it. Files such as the session information management file and debug information file (when the debug function is enabled) are stored.
