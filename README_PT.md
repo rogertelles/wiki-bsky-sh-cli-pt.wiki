@@ -35,13 +35,13 @@ sudo ./install.sh
 
 Para obter mais detalhes, consulte [Documento de instalação](INSTALL_PT.md).
 
-There is a file called `bsky` under the `bin` subdirectory of the installation destination, and this is the startup command.
+Existe um arquivo chamado `bsky` dentro do subdiretório `bin` no destino da instalação, e este é o comando de inicialização.
 
-Launch the bsky command from the shell by specifying the path, just like any common command or shell script.
+Inicie o comando **`bsky`** a partir do shell especificando o caminho, assim como qualquer comando comum ou script de shell.
 
-Unless otherwise configured, it is assumed that the `bin` and `lib` directories of the provided files exist under the same directory.
+A menos que configurado de outra forma, assume-se que os diretórios **`bin`** e **`lib`** dos arquivos fornecidos existem no mesmo diretório.
 
-Additionally, the tools listed in [Required tools](#required-tools) below must be executable.
+Além disso, as ferramentas estão listadas em [Ferramentas necessárias](#required-tools) e devem ser executáveis.
 
 ## Tutorial
 ### Login (Sign in)
