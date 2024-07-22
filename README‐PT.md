@@ -19,9 +19,9 @@ O objetivo desta ferramenta é poder executá-la usando um ambiente de execuçã
 Atualmente está em desenvolvimento e será enriquecido com funcionalidades no futuro.
 
 ## Como usar
-You can install (copy files, edit the login script to set the environment variable PATH) by running `install.sh` included in the provided file. When you run `install.sh`, the installation destination etc. will be confirmed. 
+Você pode instalar (Copiando arquivos, editando o script de login para definir a variável de ambiente PATH) rodando `install.sh` incluído no arquivo fornecido. Quando você roda o `install.sh`, o destino da instalação etc. será confirmado. Em outras palavras. Utilize sempre que possível o install.sh para obter o PATH configurado em seu .bashrc arquivo.
 
-If you install it as a super user (sudo or root user), it will be configured for use by all users. If you install it as a general user, it will be set so that it can only be used by the user who installed it.
+Se você instala como superusuário (sudo ou root user), ele será configurado para uso por todos os usuários. Se você instalá-lo como usuário normal, ele será configurado para que só possa ser usado pelo usuário que o instalou. 
 
 Execution example:
 ```
