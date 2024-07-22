@@ -168,9 +168,9 @@ Atualmente está em desenvolvimento e expandiremos a API compatível no futuro.
 > - Não há nenhum parâmetro de arquivo API que especifique o perfil. Especifique-o usando a variável shell `BSKYSHCLI_PROFILE` durante a execução.
 >    - ```BSKYSHCLI_PROFILE=<nome do profile> sh <nome da API>```
 
-## Disclaimer
+## Isenção de responsabilidade
 > [!WARNING]
-> The author cannot be held responsible for any damages or troubles incurred as a result of use.
+> O autor não pode ser responsabilizado por quaisquer danos ou problemas ocorridos como resultado do uso.
 
 ## License
-This software is released under the MIT license. Please refer to [LICENSE](https://github.com/bills-appworks/bsky-sh-cli/blob/main/LICENSE).
+Este software é lançado sob a licença do MIT. Consulte [LICENSE](https://github.com/bills-appworks/bsky-sh-cli/blob/main/LICENSE).
