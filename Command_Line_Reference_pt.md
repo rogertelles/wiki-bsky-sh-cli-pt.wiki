@@ -226,38 +226,38 @@ Faça várias postagens. Você pode selecionar postagens de tópicos, etc. Atual
 
 | String especificada para `<display mode>` | Método de exibição de URL |
 | --- | --- |
-| `omit-tail` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a última parte. Este é o padrão se a opção `--url` não for especificada. |
+| `omit-tail` | Se a URL for maior que um determinado comprimento, ela será encurtada omitindo a última parte. Este é o padrão se a opção `--url` não for especificada. |
 | `omit-middle` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a parte do meio. |
 | `full` | Torna o URL conforme especificado sem encurtá-lo. No entanto, dependendo do cliente de exibição, pode ser abreviado. |
 
-- `--langs '<language code>[,...]'` specifies the language code (such as en or ja) included in the post. For multiple language codes, specify them as a comma-separated list.
-- `--separator-prefix '<separator string>'` splits posts within a single specified text (`--text` option, a file specified by the `--text-files` option, or standard input) at lines starting with the specified `<separator string>`.
-  - The delimiter line itself is excluded from the post.
-  - In the delimiter line, everything from `<separator string>` to the end of the line (line break) is ignored (treated as a comment).
-  - If the content of the separated unit is just a line break, that part will be excluded from the post.
-- `--preview` does not actually post, but only displays (previews) the content of the post for confirmation.
-- `--output-json` outputs in JSON format. The content will change depending on the `--mode` option.
+- `--langs '<language code>[,...]'` especifica o código do idioma (such as en , ja ou pt) incluído na postagem. Para códigos de vários idiomas, especifique-os como uma lista separada por vírgulas.
+- `--separator-prefix '<separator string>'` divide postagens dentro de um único texto especificado (`--text` option, um arquivo especificado pelo `--text-files` option, ou entrada padrão) nas linhas que começam com o especificado `<separator string>`.
+  - A própria linha delimitadora é excluída da postagem.
+  - Na linha delimitadora, tudo, desde `<separator string>` até o final da linha (quebra de linha) é ignorado (tratado como um comentário).
+  - Se o conteúdo da unidade separada for apenas uma quebra de linha, essa parte será excluída da postagem.
+- `--preview` na verdade não publica, mas apenas exibe (visualiza) o conteúdo da postagem para confirmação.
+- `--output-json` saídas no formato JSON. O conteúdo mudará dependendo do `--mode` option.
 
-| String specified for `<multiple post mode>` in the `--mode` option | JSON output content |
+| String especificada para `<multiple post mode>` na opção `--mode`  | conteúdo de saída JSON |
 | --- | --- |
-| `thread` | This is the response content for the API `app.bsky.feed.getPostThread`, which specifies the first post. |
-| `sibling` | This is the response content for the API `app.bsky.feed.getPostThread`, which specifies the first post. |
-| `independence` | This is the response content for the API `app.bsky.feed.getPosts`, which specifies all posts. |
+| `thread` | Este é o conteúdo da resposta para a API `app.bsky.feed.getPostThread`, que especifica a primeira postagem. |
+| `sibling` | Este é o conteúdo da resposta para a API `app.bsky.feed.getPostThread`, que especifica a primeira postagem. |
+| `independence` | Este é o conteúdo da resposta para a API `app.bsky.feed.getPosts`, que especifica todas as postagens. |
 
-The post will be displayed as the execution result.
+A postagem será exibida como o resultado da execução.
 
-Text can be specified from standard input (pipe/redirect/interactive). If none of the `--text` option, `--text-files` option, and standard input (pipe/redirect) are specified, input will be interactive.
+O texto pode ser especificado a partir da entrada padrão (pipe/redirect/interactive). Se nenhuma das opções `--text`, opção `--text-files` e entrada padrão (pipe/redirect) forem especificadas, a entrada será interativa.
 
-Standard input (pipe/redirect), `--text` option, and `--text-files` option can be specified at the same time. The order of multiple submissions will be text specified in standard input -> text specified in `--text` -> files specified in `--text-files`.
+Entrada padrão (pipe/redirect), opção `--text` e opção `--text-files` podem ser especificadas ao mesmo tempo. A ordem de envios múltiplos será o texto especificado na entrada padrão -> texto especificado em `--text` -> arquivos especificados em `--text-files`.
 
-The total maximum number of posts will be 10.
+O número máximo total de postagens será 10.
 
-Images and link index are not currently supported.
+Imagens e índice de links não são suportados atualmente.
 
-Newlines at the end of text are ignored.
+Novas linhas no final do texto são ignoradas.
 
-## Reply (`reply`)
-Reply to the specified post.
+## Responder (`reply`)
+Responder à postagem especificada.
 
 ```bsky reply --index <index> [--text '<text>'] [--text-file '<path to text file>'] [--image<N> <path to image file> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
