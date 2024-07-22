@@ -103,7 +103,7 @@ Por exemplo, para obter ajuda para o comando `post`, execute-o da seguinte forma
 
 ```bsky post help```
 
-Consulte também o [Command Line Reference](https://github.com/bills-appworks/bsky-sh-cli/wiki/Command-Line-Reference) no [Wiki](https://github.com/bills-appworks/bsky-sh-cli/wiki).
+Consulte também o [Command Line Reference](https://github.com/bills-appworks/bsky-sh-cli/wiki/Command_Line_Reference_pt) no [Wiki](https://github.com/bills-appworks/bsky-sh-cli/wiki).
 
 ## Summary of what you can (and cannot) do at the moment
 - What you can do
