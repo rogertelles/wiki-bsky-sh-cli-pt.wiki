@@ -7,7 +7,7 @@
 | `[]` | parâmetro opcional   |
 | `...`| Múltiplas ocorrências na mesma linha. | 
 
-### Detalhando :EMOJICODE::sunglasses:
+### Detalhando :sunglasses:
 
 A parte usando maior e menor tag encerrada `<>` significa que precisa especificar uma string correspondente. 
 Não deve ser omitido. 
