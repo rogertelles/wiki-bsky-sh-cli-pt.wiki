@@ -350,36 +350,36 @@ Citando e postando a postagem especificada.
   - `<link index>` especifica um número. Especifique o número da ordem de aparência de vários URLs de link que existem no texto para gerar um cartão de link. Se você especificar 0, nenhum cartão de link será gerado.
 - `--url <display mode>` especifica como o URL contido no texto da postagem é exibido. O seguinte pode ser especificado.
 
-| String specified for `<display mode>` | Método de exibição de URL |
+| String especificada para `<display mode>` | Método de exibição de URL |
 | --- | --- |
-| `omit-tail` | If the URL is longer than a certain length, it will be shortened by omitting the last part. This is the default if the `--url` option is not specified. |
-| `omit-middle` | If the URL is longer than a certain length, it will be shortened by omitting the middle part. |
-| `full` | Makes the URL as specified without shortening it. However, depending on the display client, it may be abbreviated. |
+| `omit-tail` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a última parte. Este é o padrão se a opção `--url` não for especificada. |
+| `omit-middle` | Se o URL for maior que um determinado comprimento, ele será encurtado omitindo a parte do meio. |
+| `full` | Torna o URL conforme especificado sem encurtá-lo. No entanto, dependendo do cliente de exibição, pode ser abreviado. |
 
-- `--langs '<language code>[,...]'` specifies the language code (such as en or ja) included in the post. For multiple language codes, specify them as a comma-separated list.
-- `--preview` does not actually post, but only displays (previews) the content of the post for confirmation.
-- `--output-json` outputs in JSON format. This is the response content of the API `app.bsky.feed.getPosts`.
+- `--langs '<language code>[,...]'` especifica o código do idioma (como en ou ja) incluído na postagem. Para códigos de vários idiomas, especifique-os como uma lista separada por vírgulas.
+- `--preview` na verdade não publica, mas apenas exibe (visualiza) o conteúdo da postagem para confirmação.
+- `--output-json` saídas no formato JSON. Este é o conteúdo da resposta da API `app.bsky.feed.getPosts`.
 
-The post will be displayed as the execution result.
+A postagem será exibida como o resultado da execução.
 
-Only one of the `--text` option and the `--text-file` option can be specified.
+Apenas uma das opções `--text` e a opção `--text-file` podem ser especificadas.
 
-Text can be specified from standard input (pipe/redirect/interactive). If none of the `--text` option, `--text-file` option, and standard input (pipe/redirect) are specified, input will be interactive.
+O texto pode ser especificado a partir da entrada padrão (pipe/redirecionamento/interativo). Se nenhuma das opções `--text`, opção `--text-file` e entrada padrão (pipe/redirect) forem especificadas, a entrada será interativa.
 
-If you specify an image, a link card will not be generated even if a link URL exists in the text.
+Se você especificar uma imagem, um cartão de link não será gerado, mesmo que exista um URL de link no texto.
 
-Newlines at the end of text are ignored.
+Novas linhas no final do texto são ignoradas.
 
-## Like (`like`)
-Like the specified post.
+## Curtir (`like`)
+Curtir uma postagem especificada.
 
 ```bsky like --index <index> [--output-json]```
 
 ```bsky like --uri <AT-URI> --cid <CID> [--output-json]```
 
-- `--index <index>` specifies the value of `[ViewIndex:<index>]` that is displayed at the beginning of posts displayed using `timeline` or `feed` commands, etc. This indicates the post to be liked.
--  `--uri <AT-URI> and --cid <CID>` specify the value that will be displayed (`[uri:<AT-URI>]`, `[cid:<CID>]`) when the --output-id option is specified with the timeline or feed command. This indicates the post to be liked.
-- `--output-json` outputs in JSON format. The content is as follows.
+- `--index <index>` especifica o valor de `[ViewIndex:<index>]` que é exibido no início das postagens exibidas usando os comandos `timeline` ou `feed`, etc. Isso indica a postagem a ser curtida.
+-  `--uri <AT-URI> and --cid <CID>` especifique o valor que será exibido (`[uri:<AT-URI>]`, `[cid:<CID>]`) quando a opção --output-id for especificada com o comando timeline ou feed. Isso indica a postagem a ser curtida.
+- `--output-json` saídas no formato JSON. O conteúdo é o seguinte.
 ```
 {
   "like":<Response content of API com.atproto.repo.createRecord>,
@@ -387,28 +387,28 @@ Like the specified post.
 }
 ```
 
-As a result of the execution, the post to be liked and the like uri (AT-URI) will be displayed.
+Como resultado da execução, será exibido o post a ser curtido e o uri like (AT-URI).
 
-## Displaying threads (reply-related posts) (`thread`)
-Displays the thread (reply destination of the post, chain of replies to the post) related to the specified post.
+## Exibindo tópicos (reply-related posts) (`thread`)
+Exibe o tópico (destino da resposta da postagem, cadeia de respostas à postagem) relacionado à postagem especificada.
 
-```bsky --index <index> [--depth <maximum number of levels to display replies to specified post>] [--parent-height <maximum number of levels to display replies to from specified post>] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky --index <index> [--depth <número máximo de níveis para exibir respostas a uma postagem especificada>] [--parent-height <número máximo de níveis para exibir respostas de especificado post>] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-```bsky --uri <AT-URI> [--depth <maximum number of levels to display replies to specified post>] [--parent-height <maximum number of levels to display replies to from specified post>] [--output-langs] [--output-id] [--output-via] [--output-json]```
+```bsky --uri <AT-URI> [--depth <número máximo de níveis para exibir respostas a determinados post>] [--parent-height <número máximo de níveis para exibir respostas de especificado post>] [--output-langs] [--output-id] [--output-via] [--output-json]```
 
-- `--index <index>` specifies the value of `[ViewIndex:<index>]` that is displayed at the beginning of posts displayed using `timeline` or `feed` commands, etc. This will indicate which posts will be displayed in the thread.
--  `--uri <AT-URI> and --cid <CID>` specify the value that will be displayed (`[uri:<AT-URI>]`, `[cid:<CID>]`) when the --output-id option is specified with the timeline or feed command. This will indicate which posts will be displayed in the thread.
-- `--depth <maximum number of levels to display replies to specified post>` specifies the maximum number of layers to display in the chain (layers) of replies to replies... to the specified post. You can specify a value from 0 to 1000 (default is 6 if the `--depth` option is omitted).
-- `--parent-height <maximum number of levels to display replies to from specified post>` specifies the maximum number of levels to display the chain (layer) of reply destination from the specified post. You can specify a value from 0 to 1000 (default is 80 if the `--parent-height` option is omitted).
-- `--output-langs` instructs to display tha language information specified at the time of posting.
-- `--output-id` instructs to display internal identification information such as (AT-)URI and CID.
-- `--output-via` instructs to display the name of the client (app) used for the post, if the information exists in the post data (unofficial field `via`).
-- `--output-json` outputs in JSON format. This is the response content of the API `app.bsky.feed.getPostThread`. The `--output-langs`, `--output-id` and `--output-via` options are ignored.
+- `--index <index>` especifica o valor de `[ViewIndex:<index>]` que é exibido no início das postagens exibidas usando os comandos `timeline` ou `feed`, etc. Isso indicará quais postagens serão exibidas no tópico.
+-  `--uri <AT-URI> and --cid <CID>` especifique o valor que será exibido (`[uri:<AT-URI>]`, `[cid:<CID>]`) quando a opção --output-id for especificada com o comando timeline ou feed. Isso indicará quais postagens serão exibidas no tópico.
+- `--depth <número máximo de níveis para exibir respostas a uma postagem especificada>` especifica o número máximo de camadas a serem exibidas na cadeia (camadas) de respostas para respostas... para a postagem especificada. Você pode especificar um valor de 0 a 1000 (o padrão é 6 se a opção ``--depth` for omitida).
+- `--parent-height <número máximo de níveis para exibir respostas da postagem especificada>` especifica o número máximo de níveis para exibir a cadeia (camada) de destino da resposta da postagem especificada. Você pode especificar um valor de 0 a 1000 (o padrão é 80 se a opção `--parent-height` for omitida).
+- `--output-langs` instrui a exibir as informações do idioma especificado no momento da postagem.
+- `--output-id` instrui a exibir informações de identificação interna, como (AT-)URI and CID.
+- `--output-via` instrui a exibir o nome do cliente (app) utilizado para a postagem, caso a informação exista nos dados da postagem (campo não oficial `via`).
+- `--output-json` saídas no formato JSON. Este é o conteúdo da resposta da API `app.bsky.feed.getPostThread`. O `--output-langs`, `--output-id` and `--output-via` outras opções serão ignoradas.
 
-As a result, reply-related threads centered on the specified post will be displayed. The index of the specified post is 0, the reply direction is an index starting with a negative number, and the reply to the post is an index starting with a positive number. Since there may be multiple replies to a post, a tree structure will be created that shows the number of replies at each level, separated by hyphens.
+Como resultado, serão exibidos tópicos relacionados à resposta centralizados na postagem especificada. O índice da postagem especificada é 0, a direção da resposta é um índice começando com um número negativo e a resposta à postagem é um índice começando com um número positivo. Como pode haver múltiplas respostas a uma postagem, será criada uma estrutura em árvore que mostra o número de respostas em cada nível, separadas por hífens.
 
-## Profile display (`profile`)
-Displays the specified user's profile.
+## Exibição de perfil (`profile`)
+Exibe o perfil do usuário especificado.
 
 ```bsky profile --actor <handle or DID> [--output-id] [--output-json]```
 
@@ -416,10 +416,12 @@ Displays the specified user's profile.
 
 ```bsky profile --did <DID> [--output-id] [--output-json]```
 
-- `--actor`, `--handle`, `--did` specify the user. The only difference between them is the type of handle and DID (internal ID that indicates the user) that can be specified.
-  - If both are omitted, the logged in user's own profile information will be displayed.
-- `--output-id` instructs to display internal identification information such as (AT-)URI and CID.
-- `--output-json` outputs in JSON format. This will be the response content of the API `app.bsky.actor.getProfile`. The `--output-id` option is ignored.
+- `--actor`, `--handle`, `--did` especifique o usuário. A única diferença entre eles é o tipo de identificador e DID (ID interno que indica o usuário) que podem ser especificados.
+- Se ambos forem omitidos, serão exibidas as informações do perfil do próprio usuário logado.
+- `--output-id` instrui para exibir informações de identificação interna, como (AT-)URI e CID.
+- `--output-json` no formato JSON. 
+ Este será o conteúdo da resposta da API `app.bsky.actor.getProfile`. 
+ A opção `--output-id` é ignorada.
 
 ## Displaying bsky command related information (`info`)
 Displays information related to the bsky command.
