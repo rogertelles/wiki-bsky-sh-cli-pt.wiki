@@ -270,7 +270,7 @@ Responder à postagem especificada.
 - `--text-file '<path to text file>'` specifies the path of the file containing the text to be posted. Only a single file can be specified.
   - Example: `--text-file '/path/to/a.txt'`
   - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--image<N> <path to image file>` specifies the image to be attached to the post. Up to 4 can be specified.
+- `--image<N> <caminho para o arquivo de imagem>` specifies the image to be attached to the post. Up to 4 can be specified.
   - `<N>` specifies a number from 1 to 4. If omitted, it is the same as specifying 1. Specify it after `--image` without any spaces.
 - `--alt<N> '<alt text>'` specifies the ALT (alternative) text for the image. This is the description of the image provided for visually impaired and low vision people.
   - `<N>` specifies a number from 1 to 4 that corresponds to the image specified in `--image<N>`. If omitted, it is the same as specifying 1. Specify it after `--alt` without any spaces.
@@ -278,7 +278,7 @@ Responder à postagem especificada.
   - `<link index>` specifies a number. Specify the appearance order number of multiple link URLs that exist in the text to generate a link card. If you specify 0, no link card will be generated.
 - `--url <display mode>` specifies how the URL contained in the post text is displayed. The following can be specified.
 
-| String specified for `<display mode>` | URL display method |
+| String specified for `<display mode>` | Método de exibição de URL |
 | --- | --- |
 | `omit-tail` | If the URL is longer than a certain length, it will be shortened by omitting the last part. This is the default if the `--url` option is not specified. |
 | `omit-middle` | If the URL is longer than a certain length, it will be shortened by omitting the middle part. |
@@ -322,7 +322,7 @@ Quoting and posting the specified post.
 
 ```bsky quote --index <index> [--text '<text>'] [--text-file '<path to text file>'] [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
-```bsky quote --uri <AT-URI> --cid <CID> [--text '<text>'] [--text-file '<path to text file>'] [--image<N> <path to image file> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
+```bsky quote --uri <AT-URI> --cid <CID> [--text '<text>'] [--text-file '<path to text file>'] [--image<N> <caminho para o arquivo de imagem> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
 - `--index <index>` specifies the value of `[ViewIndex:<index>]` that is displayed at the beginning of posts displayed using `timeline` or `feed` commands, etc. This indicates the post to quote.
 -  `--uri <AT-URI> and --cid <CID>` specify the value that will be displayed (`[uri:<AT-URI>]`, `[cid:<CID>]`) when the --output-id option is specified with the timeline or feed command. This indicates the post to quote.
@@ -331,7 +331,7 @@ Quoting and posting the specified post.
 - `--text-file '<path to text file>'` specifies the path of the file containing the text to be posted. Only a single file can be specified.
   - Example: `--text-file '/path/to/a.txt'`
   - If standard input (pipe/redirect) is specified, this option is ignored.
-- `--image<N> <path to image file>` specifies the image to be attached to the post. Up to 4 can be specified.
+- `--image<N> <caminho para o arquivo de imagem>` specifies the image to be attached to the post. Up to 4 can be specified.
   - `<N>` specifies a number from 1 to 4. If omitted, it is the same as specifying 1. Specify it after `--image` without any spaces.
 - `--alt<N> '<alt text>'` specifies the ALT (alternative) text for the image. This is the description of the image provided for visually impaired and low vision people.
   - `<N>` specifies a number from 1 to 4 that corresponds to the image specified in `--image<N>`. If omitted, it is the same as specifying 1. Specify it after `--alt` without any spaces.
@@ -339,7 +339,7 @@ Quoting and posting the specified post.
   - `<link index>` specifies a number. Specify the appearance order number of multiple link URLs that exist in the text to generate a link card. If you specify 0, no link card will be generated.
 - `--url <display mode>` specifies how the URL contained in the post text is displayed. The following can be specified.
 
-| String specified for `<display mode>` | URL display method |
+| String specified for `<display mode>` | Método de exibição de URL |
 | --- | --- |
 | `omit-tail` | If the URL is longer than a certain length, it will be shortened by omitting the last part. This is the default if the `--url` option is not specified. |
 | `omit-middle` | If the URL is longer than a certain length, it will be shortened by omitting the middle part. |
