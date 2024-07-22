@@ -474,31 +474,32 @@ Displays the number of characters in the specified text.
 
 ```bsky size [--text '<text>'] [--text-files '<test file path>[:...]'] [--separator-prefix '<separator string>'] [--count-only] [--output-json]```
 
-- `--text '<text>'` specifies the text of the post candidate whose character count is to be displayed. It is recommended to use single quotes to prevent spaces, newlines, and escaped characters from being interpreted by the shell.
-- `--text-files '<text file path>[:...]'` specifies the path of the file containing the text of the post candidate whose character count is to be displayed. For multiple files, specify them by separating them with colons.
-- `--separator-prefix '<separator string>'` splits posts within a single specified text (`--text` option, a file specified by the `--text-files` option, or standard input) at lines starting with the specified `<separator string>`.
-  - The delimiter line itself is excluded from the post.
-  - In the delimiter line, everything from `<separator string>` to the end of the line (line break) is ignored (treated as a comment).
-  - If the content of the separated unit is just a line break, that part will be excluded from the post.
-- `--count-only` displays only the number of characters if specified.
-- `--output-json` outputs in JSON format. The `--count-only` option is ignored.
+- `--text '<text>'` especifica o texto do post candidato cuja contagem de caracteres deve ser exibida. Recomenda-se usar aspas simples para evitar que espaços, novas linhas e caracteres de escape sejam interpretados pelo shell.
+- `--text-files '<text file path>[:...]'` especifica o caminho do arquivo que contém o texto do post candidato cuja contagem de caracteres deve ser exibida. Para vários arquivos, especifique-os separando-os com dois pontos.
+- `--separator-prefix '<separator string>'` divide postagens dentro de um único texto especificado (opção `--text`, um arquivo especificado pela opção `--text-files` ou entrada padrão) nas linhas que começam com o especificado `<separator string>`.
+  - A própria linha delimitadora é excluída da postagem.
+  - Na linha delimitadora, tudo desde `<separator string>` até o final da linha (quebra de linha) é ignorado (tratado como um comentário).
+  - Se o conteúdo da unidade separada for apenas uma quebra de linha, essa parte será excluída da postagem.
+- `--count-only` exibe apenas o número de caracteres se especificado.
+- `--output-json` saídas no formato JSON. A opção `--count-only` é ignorada.
 
-Text can be specified from standard input (pipe/redirect/interactive). If none of the `--text` option, `--text-files` option, and standard input (pipe/redirect) are specified, input will be interactive.
+O texto pode ser especificado a partir da entrada padrão (pipe/redirecionamento/interativo). 
+Se nenhuma das opções `--text`, opção `--text-files` e entrada padrão (pipe/redirect) forem especificadas, a entrada será interativa.
 
-Standard input (pipe/redirect), `--text` option, and `--text-files` option can be specified at the same time.
+Entrada padrão (pipe/redirect), opção `--text` e opção `--text-files` podem ser especificadas ao mesmo tempo.
 
-Newlines at the end of text are ignored.
+As novas linhas no final do texto são ignoradas.
 
-If `--count-only` is not specified, whether the post limit of 300 characters is exceeded or not and the text file path will also be displayed.
+Se `--count-only` não for especificado, se o limite de postagem de 300 caracteres foi excedido ou não e o caminho do arquivo de texto também será exibido.
 
-## Command list help display (`help`)
-Display a list of commands.
+## Exibição de ajuda da lista de comandos (`help`)
+Exibir uma lista de comandos.
 
 ```bsky help```
 
-## bsky command version number display (`version`)
-Displays the version number of the bsky command.
+## Exibir número da versão do comando bsky (`version`)
+Exibe o número da versão do comando bsky.
 
-This is the same as specifying `--version` as a global option.
+Isto é o mesmo que especificar `--version` como uma opção global.
 
 ```bsky version```
