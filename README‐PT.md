@@ -7,18 +7,18 @@
 
 # Bluesky em shell sh
 
-Bluesky CLI (Command Line Interface) implementation in shell script
+Bluesky CLI (Interface da Linha de comando) implementação em shell script
 
 <img src="https://github.com/bills-appworks/bsky-sh-cli/wiki/images/README-sample.png" width="100%">
 
-## Summary
-This is a tool for using Bluesky (bsky.social/bsky.app) from the command line in a Unix-like environment shell.
+## Resumo
+Esta é uma ferramenta para usar na Bluesky (bsky.social/bsky.app) via linha de comando shell sh, ambiente semelhante ao Unix.
 
-The goal of this tool is to be able to run it using a shell script execution environment similar to the sh:Bourne Shell family and some dependent tools.
+O objetivo desta ferramenta é poder executá-la usando um ambiente de execução de shell script semelhante ao sh:Da Família Bourne Shell e algumas ferramentas dependentes.
 
-It is currently under development and will be enriched with functionality in the future.
+Atualmente está em desenvolvimento e será enriquecido com funcionalidades no futuro.
 
-## How to use
+## Como usar
 You can install (copy files, edit the login script to set the environment variable PATH) by running `install.sh` included in the provided file. When you run `install.sh`, the installation destination etc. will be confirmed. 
 
 If you install it as a super user (sudo or root user), it will be configured for use by all users. If you install it as a general user, it will be set so that it can only be used by the user who installed it.
