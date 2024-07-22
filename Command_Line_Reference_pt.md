@@ -443,11 +443,11 @@ Os seguintes valores podem ser especificados para `<subcommand>`.
 Ao especificar as opções de destino de exibição a seguir, você poderá exibir somente os destinos especificados. 
 Se omitido, todos os alvos serão exibidos.
 
-| `<opção de exibição do destino>` | Exibir conteúdo |
+| `<Destino>` | Vai exibir este conteúdo |
 | --- | --- |
-| `--all` | Show all targets. |
-| `--which` | Displays the session information storage file path. |
-| `--status` | Display login status. |
+| `--all` | Mostrar todos os alvos. |
+| `--which` | Exibe o caminho do arquivo de armazenamento de informações da sessão. |
+| `--status` | Exibir status de login. |
 | `--login` | Display login date and time. |
 | `--refresh` | Displays the latest session identification information update date and time. |
 | `--handle` | Displays the handle of the logged in user. |
