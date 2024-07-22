@@ -1,5 +1,10 @@
 
 # Formato deste documento
+
+* `<>` Não deve ser omitido
+* `[]` parâmetro opcional 
+* `...` Múltiplas ocorrências na mesma linha. 
+
 A parte usando maior e menor tag encerrada `<>` significa que precisa especificar uma string correspondente. 
 Não deve ser omitido. 
 
