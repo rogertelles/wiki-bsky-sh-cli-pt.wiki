@@ -417,23 +417,23 @@ Exibe o perfil do usuário especificado.
 ```bsky profile --did <DID> [--output-id] [--output-json]```
 
 - `--actor`, `--handle`, `--did` especifique o usuário. A única diferença entre eles é o tipo de identificador e DID (ID interno que indica o usuário) que podem ser especificados.
-- Se ambos forem omitidos, serão exibidas as informações do perfil do próprio usuário logado.
+ Se ambos forem omitidos, serão exibidas as informações do perfil do próprio usuário logado.
 - `--output-id` instrui para exibir informações de identificação interna, como (AT-)URI e CID.
 - `--output-json` no formato JSON. 
  Este será o conteúdo da resposta da API `app.bsky.actor.getProfile`. 
  A opção `--output-id` é ignorada.
 
-## Displaying bsky command related information (`info`)
-Displays information related to the bsky command.
+## Exibindo informações relacionadas ao comando bsky (`info`)
+Exibe informações relacionadas ao comando bsky.
 
 ```bsky info <subcommand>```
 
-The following values can be specified for `<subcommand>`.
+Os seguintes valores podem ser especificados para `<subcommand>`.
 
-| `<subcommand>` | Display content |
+| `<subcommand>` | Exibir conteúdo |
 | --- | --- |
-| session | Information about the session<br>Login status, handle, display index, etc. |
-| meta | bsky command meta information.<br>such as path and customization configurations. |
+| session | Informações sobre a sessão<br>Status de login, identificador, índice de exibição, etc. |
+| meta | bsky meta informações de comando.<br>como caminho e configurações de personalização. |
 
 ### `session` subcommand
 ```bsky info session [<display target option>]```
