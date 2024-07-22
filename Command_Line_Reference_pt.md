@@ -1,9 +1,12 @@
 
 # Formato deste documento
 
-* `<>` Não deve ser omitido
-* `[]` parâmetro opcional 
-* `...` Múltiplas ocorrências na mesma linha. 
+| `tag` | Mini-dica |
+| --- | --- |
+
+|* `<>` | Não deve ser omitido |
+|* `[]` | parâmetro opcional   |
+|* `...`| Múltiplas ocorrências na mesma linha. | 
 
 ### Detalhando
 
