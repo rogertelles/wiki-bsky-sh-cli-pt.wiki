@@ -12,10 +12,10 @@
 A parte usando maior e menor tag encerrada `<>` significa que precisa especificar uma string correspondente. 
 Não deve ser omitido. 
 
-Por exemplo, `<password>` destina-se a ser usado para inserir uma sequência de caracteres para a senha em seu lugar.
+Por exemplo, `<password:unlock:>` destina-se a ser usado para inserir uma sequência de caracteres para a senha em seu lugar.
 
 Partes incluídas usando-se `[]` significa que eles podem ser omitidos. 
-Por exemplo, `[--password <password>]` significa que o `--password` é uma opção opcional e a string pode ser omitida.
+Por exemplo, `[--password <password:unlock:>]` significa que o `--password` é uma opção opcional e a string pode ser omitida.
 
 `...` significa que a parte anterior pode ser especificada várias vezes.
 
@@ -72,7 +72,7 @@ O formato da parte da opção é o seguinte:
 
 ```--version```
 
-# Comando
+# Comando :pencil2:
 Abaixo está uma lista de comandos no momento em que este documento foi criado/atualizado. Observe que pode haver diferenças em relação à situação real devido a razões de manutenção.
 
 Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada comando, conforme mostrado abaixo.
@@ -105,10 +105,10 @@ Detalhes para cada comando descrito em [Comando](#command) são fornecidos abaix
 ## Login (`login`)
 Executa autenticação estabelece uma sessão (estado do login) com a conta especificada.
 
-```bsky login [--handle <NomeDaConta>] [--password <password>]```
+```bsky login [--handle <NomeDaConta>] [--password <password:unlock:>]```
 
 -  Para <NomeDaConta>, especifique o nome de usuário da conta Bluesky que você está usando. O sinal de arroba no início do nome de usuário não é obrigatório. O login usando o endereço de e-mail não é possível no momento. Para a conta padrão Bluesky, o nome de domínio (.bsky.social) é opcional. Você também pode especificar um domínio que você mesmo configurou.
-- Para <password>, especifique a senha correspondente ao identificador (nome de usuário).
+- Para <password:unlock:>, especifique a senha correspondente ao identificador (nome de usuário).
 
 Se você omitir um ou ambos `--handle` e `--password`, um prompt aparecerá na tela permitindo que você insira o item omitido.
 
