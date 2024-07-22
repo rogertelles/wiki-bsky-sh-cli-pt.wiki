@@ -33,7 +33,7 @@ sudo ./install.sh
 ./install.sh
 ```
 
-Para obter mais detalhes, consulte [Documento de instalação](INSTALL.md).
+Para obter mais detalhes, consulte [Documento de instalação](INSTALL-PT.md).
 
 There is a file called `bsky` under the `bin` subdirectory of the installation destination, and this is the startup command.
 
