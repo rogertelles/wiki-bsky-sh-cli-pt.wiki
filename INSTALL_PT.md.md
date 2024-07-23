@@ -11,11 +11,13 @@ Se você criar ou modificar (adicionar) um script de login que defina a variáve
 
 ## O que `install.sh` faz
 
-1. Verifique a existência de alguns arquivos nos subdiretórios `bin` e `lib`. 
+1. Verifique a existência de alguns arquivos nos subdiretórios **`bin`** e **`lib`**. <br> 
    Presume-se que a estrutura de diretórios e arquivos seja a mesma fornecida.
 
-2. Verifique a existência dos comandos necessários ao executar esta ferramenta. Caso não exista, instale as ferramentas necessárias com antecedência. Os seguintes comandos são verificados (sujeitos a alterações dependendo da versão):
-   - Required
+2. Verifique a existência dos comandos necessários ao executar esta ferramenta. <br>
+   Caso não exista, instale as ferramentas necessárias com antecedência.<br> 
+   Os seguintes comandos são verificados (sujeitos a alterações dependendo da versão):
+   - Obrigatória
      - `curl`
      - `jq`
      - `sed` : Requires GNU sed. Check for errors when specifying the `-z` option.
