@@ -3,7 +3,7 @@
 ## Visão geral
 Você pode instalar esta ferramenta em seu ambiente executando o instalador simples: `install.sh` incluído no arquivo fornecido.
 
-O seguinte descreve o que fazer. Se não atender às suas necessidades, consulte [Instalação manual](#manual-installation).
+O seguinte descreve o que fazer. Se não atender às suas necessidades, consulte [Instalação manual](.md#manual-installation).[[Instalação manual|#manual-installation]]
 
 Se necessário, você será solicitado a confirmar a execução ou entrada durante a instalação (a confirmação ou entrada pode não ser necessária dependendo da [opção de comando install.sh](#installsh-command-options)).
 
