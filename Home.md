@@ -1,3 +1,5 @@
+![logo BlueSky ](https://github.com/OzzyCzech/bluesky-icon/blob/main/src/bluesky-icon.svg)
+
 # BEM-VINDO para o wiki bsky-sh-cli em português !
 
 _Compatible version: v0.8.0_
@@ -11,4 +13,3 @@ Traduzindo o app bsky-sh-cli (Bluesky em shell sh) wiki
 
 [Command Line Reference-pt](https://github.com/rogertelles/wiki-bsky-sh-cli-pt/wiki/Command_Line_Reference_pt) 
 
-![logo BlueSky ](https://github.com/OzzyCzech/bluesky-icon/blob/main/src/bluesky-icon.svg)
