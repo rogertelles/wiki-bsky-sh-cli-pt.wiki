@@ -1,7 +1,5 @@
 # BEM-VINDO para o wiki-bsky-sh-cli-pt !
 
-## Em andamento a tradução
-
 _Compatible version: v0.8.0_
 
 ## Agradecimentos 
