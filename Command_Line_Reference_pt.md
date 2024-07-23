@@ -73,7 +73,7 @@ Exibe informações de versão do comando bsky. Se esta opção for especificada
 O formato da parte da opção é o seguinte:
 
 ```--version```
-#command
+# command geral
 
 # Comando :pencil2:
 Abaixo está uma lista de comandos no momento em que este documento foi criado/atualizado. Observe que pode haver diferenças em relação à situação real devido a razões de manutenção.
@@ -103,7 +103,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#bsky-command-version-number-display-version) |
 
 # Referência por comando
-Detalhes para cada comando descrito em [Comando](#command) são fornecidos abaixo.
+Detalhes para cada comando descrito em [Comando](#command-geral) são fornecidos abaixo.
 
 ## Login (`login`)
 Executa autenticação estabelece uma sessão (estado do login) com a conta especificada.
