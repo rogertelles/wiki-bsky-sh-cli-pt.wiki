@@ -99,7 +99,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `profile` | Exibe o perfil do usuário especificado. | [Exibição de perfil (`profile`)](#Exibir-o-perfil) |
 | `info` | Exibe informações relacionadas ao comando bsky. | [Exibindo informações relacionadas ao comando bsky (`info`)](#Mostrar-comando-info) |
 | `size` | Exibe o número de caracteres no texto especificado. | [Exibição de tamanho (`size`)](#Exibir-tamanho) |
-| `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#command-list-help-display-help) |
+| `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#Exibir-a-lista-do-help) |
 | `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#Exibir-número-da-versão) |
 
 # reference-by-command
@@ -521,8 +521,9 @@ As novas linhas no final do texto são ignoradas.
 
 Se `--count-only` não for especificado, se o limite de postagem de 300 caracteres foi excedido ou não e o caminho do arquivo de texto também será exibido.
 
-## Exibição de ajuda da lista de comandos (`help`)
-Exibir uma lista de comandos.
+## Exibir a lista do help
+
+Exibindo a lista de comandos de (`help`)
 
 ```bsky help```
 
