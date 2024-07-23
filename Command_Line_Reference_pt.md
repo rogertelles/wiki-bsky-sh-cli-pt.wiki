@@ -1,6 +1,8 @@
 
 # Formato deste documento
 
+_Compatible version: v0.8.0_
+
 | `tag` | Mini-dica |
 | --- | --- |
 | `<>` | Não deve ser omitido |
