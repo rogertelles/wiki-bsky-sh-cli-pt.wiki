@@ -24,7 +24,7 @@ Se você criar ou modificar (adicionar) um script de login que defina a variáve
    - Recomendação
      - `file` (libmagic): Se não existir, exiba um aviso de que a postagem de imagens e os cartões de link não podem ser usados ​​e continue a instalação.
 3. Copie os subdiretórios `bin` e `lib` e os arquivos abaixo deles para o diretório de instalação especificado.
-   - O diretório de instalação de destino da cópia é especificado em [Opções de inicialização](#installsh-command-options) ou, se não for especificado, sugere-se o seguinte: Se a proposta não for o que você deseja, você pode alterá-la.
+   - O diretório de instalação de destino da cópia é especificado em [Opções de inicialização](#Opções-comando-installsh) ou, se não for especificado, sugere-se o seguinte: Se a proposta não for o que você deseja, você pode alterá-la.
      - O usuário de execução da instalação é um superusuário (quando executado com sudo ou root):
        - `/opt/bsky_sh_cli`
      - Se o usuário de execução da instalação for um usuário geral:
