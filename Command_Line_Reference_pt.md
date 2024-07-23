@@ -93,9 +93,9 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `posts` | Faça várias postagens (thread posts, etc.). | [Várias postagens (posts) (`posts`)](#Multiple-posts) |
 | `reply` | Responder à postagem especificada. | [Responder (`reply`)](#Responder-reply) |
 | `repost` | Reposte (compartilhe com os seguidores) a postagem especificada. | [Repost (`repost`)](#Repostar-repost) |
-| `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Quote post (`quote`)](#Citar-post) |
+| `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Citar post (`quote`)](#Citar-post) |
 | `like` | Curtir a postagem especificada. | [Curtir (`like`)](#like-like) |
-| `thread` | Exibe o tópico (relacionamento de resposta) referente à postagem especificada. | [Exibindo tópicos (reply-related posts) (`thread`)](#displaying-threads-reply-related-posts-thread) |
+| `thread` | Exibe o tópico (relacionamento de resposta) referente à postagem especificada. | [Exibindo tópicos (reply-related posts) (`thread`)](#Exibir-tópicos-relativo-a-postagem) |
 | `profile` | Exibe o perfil do usuário especificado. | [Exibição de perfil (`profile`)](#profile-display-profile) |
 | `info` | Exibe informações relacionadas ao comando bsky. | [Exibindo informações relacionadas ao comando bsky (`info`)](#displaying-bsky-command-related-information-info) |
 | `size` | Exibe o número de caracteres no texto especificado. | [Exibição de tamanho (`size`)](#size-display-size) |
@@ -412,7 +412,10 @@ Curtir uma postagem especificada.
 
 Como resultado da execução, será exibido o post a ser curtido e o uri like (AT-URI).
 
-## Exibindo tópicos (reply-related posts) (`thread`)
+## Exibir tópicos relativo a postagem 
+
+displaying-threads-reply-related-posts-thread (reply-related-posts) (`thread`)
+
 Exibe o tópico (destino da resposta da postagem, cadeia de respostas à postagem) relacionado à postagem especificada.
 
 ```bsky --index <index> [--depth <número máximo de níveis para exibir respostas a uma postagem especificada>] [--parent-height <número máximo de níveis para exibir respostas de especificado post>] [--output-langs] [--output-id] [--output-via] [--output-json]```
