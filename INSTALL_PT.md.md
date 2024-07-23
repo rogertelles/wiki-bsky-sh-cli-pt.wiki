@@ -9,9 +9,12 @@ Se necessário, você será solicitado a confirmar a execução ou entrada duran
 
 Se você criar ou modificar (adicionar) um script de login que defina a variável de ambiente `PATH` durante o processo de instalação, a variável de ambiente `PATH` não será definida imediatamente após a conclusão da instalação. Para executar o comando `bsky` sem especificar um caminho, faça login no shell novamente.
 
-## What `install.sh` does
-1. Check the existence of some files under the subdirectories `bin` and `lib`. It is assumed that the directory and file structure is the same as provided.
-2. Check the existence of the commands required when running this tool. If it does not exist, please install the necessary tools in advance. The following commands are checked (subject to change depending on version):
+## O que `install.sh` faz
+
+1. Verifique a existência de alguns arquivos nos subdiretórios `bin` e `lib`. 
+   Presume-se que a estrutura de diretórios e arquivos seja a mesma fornecida.
+
+2. Verifique a existência dos comandos necessários ao executar esta ferramenta. Caso não exista, instale as ferramentas necessárias com antecedência. Os seguintes comandos são verificados (sujeitos a alterações dependendo da versão):
    - Required
      - `curl`
      - `jq`
