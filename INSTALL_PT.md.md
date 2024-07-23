@@ -3,7 +3,7 @@
 ## Visão geral
 Você pode instalar esta ferramenta em seu ambiente executando o instalador simples: `install.sh` incluído no arquivo fornecido.
 
-O seguinte descreve o que fazer. Se não atender às suas necessidades, consulte [Instalação manual](.md#manual-installation).
+O seguinte descreve o que fazer. Se não atender às suas necessidades, consulte [Instalação manual](#Instalação-manual).
 
 Se necessário, você será solicitado a confirmar a execução ou entrada durante a instalação (a confirmação ou entrada pode não ser necessária dependendo da [opção de comando install.sh](#installsh-command-options)).
 
@@ -100,7 +100,6 @@ Você pode alterar o comportamento especificando as seguintes opções ao execut
       - Quando a opção `--config-langs` não é especificada:
         - O processamento não será executado.
 
-.md#manual-installation
 
 ## Instalação manual
 Se este instalador não cobrir seu método de instalação preferido (ou você não confiar nele), você poderá instalar localizando manualmente diretórios e arquivos.
