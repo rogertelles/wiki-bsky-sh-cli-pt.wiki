@@ -448,30 +448,30 @@ Se omitido, todos os alvos serão exibidos.
 | `--all` | Mostrar todos os alvos. |
 | `--which` | Exibe o caminho do arquivo de armazenamento de informações da sessão. |
 | `--status` | Exibir status de login. |
-| `--login` | Display login date and time. |
-| `--refresh` | Displays the latest session identification information update date and time. |
-| `--handle` | Displays the handle of the logged in user. |
-| `--did` | Displays the DID of the logged in user. |
-| `--index` | Displays display index information (index number) for timeline/feed/thread commands, etc. If the `--output-id` option is also specified, internal identification information such as AT-URI and cid corresponding to the index number will also be displayed. |
-| `--cursor` | Displays cursor information when paging by specifying the `--next` option with the timeline/feed/thread command, etc. |
-| `--output-id` | Also display internal identification information for some displays. |
-| `--output-json` | Output in JSON format. Other options are ignored. |
+| `--login` | Exibir data e hora de login. |
+| `--refresh` | Exibe a data e hora de atualização das informações de identificação da sessão mais recente. |
+| `--handle` | Exibe o identificador do usuário logado. |
+| `--did` | Exibe o DID do usuário logado. |
+| `--index` | Exibe informações de índice de exibição (número de índice) para comandos timeline/feed/thread, etc. Se a opção `--output-id` também for especificada, informações de identificação interna como AT-URI e cid correspondentes ao número de índice também serão exibido. |
+| `--cursor` | Exibe informações do cursor durante a paginação, especificando a opção `--next` com o comando timeline/feed/thread, etc. |
+| `--output-id` | Exibir também informações de identificação interna para alguns monitores. |
+| `--output-json` | Saída em formato JSON. Outras opções são ignoradas. |
 
 ### `meta` subcommand
-```bsky info meta [<display target option>]```
+```bsky info meta [<opção de exibição de destino>]```
 
-y only the specified targets. If omitted, all targets will be displayed.
+y apenas os alvos especificados. Se omitido, todos os alvos serão exibidos.
 
-| `<display target option>` | Display content |
+| `<opção do parâmetro>` | Exibe o conteúdo |
 | --- | --- |
-| `--all` | Show all targets. |
-| `--path` | Display path information for related directories and files. |
-| `--config` | Display customization information. |
-| `--profile` | Displays the profile name of the active (not logged out) session. `(default)` is the session when no profile option is specified as a global option. |
-| `--output-json` | Output in JSON format. Other options are ignored. |
+| `--all` | Mostrar todos os alvos. |
+| `--path` | Exibir informações de caminho para diretórios e arquivos relacionados. |
+| `--config` | Exibir informações de personalização. |
+| `--profile` | Exibe o nome do perfil da sessão ativa (não desconectada). `(padrão)` é a sessão quando nenhuma opção de perfil é especificada como opção global. |
+| `--output-json` | Saída em formato JSON. Outras opções são ignoradas. |
 
-## Size display (`size`)
-Displays the number of characters in the specified text.
+## Exibição de tamanho (`size`)
+Exibe o número de caracteres no texto especificado.
 
 ```bsky size [--text '<text>'] [--text-files '<test file path>[:...]'] [--separator-prefix '<separator string>'] [--count-only] [--output-json]```
 
