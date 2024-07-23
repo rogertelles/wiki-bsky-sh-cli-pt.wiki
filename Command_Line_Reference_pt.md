@@ -97,7 +97,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `like` | Curtir a postagem especificada. | [Curtir (`like`)](#like-like) |
 | `thread` | Exibe o tópico (relacionamento de resposta) referente à postagem especificada. | [Exibindo tópicos (reply-related posts) (`thread`)](#Exibir-tópicos-relativo-a-postagem) |
 | `profile` | Exibe o perfil do usuário especificado. | [Exibição de perfil (`profile`)](#Exibir-o-perfil) |
-| `info` | Exibe informações relacionadas ao comando bsky. | [Exibindo informações relacionadas ao comando bsky (`info`)](#displaying-bsky-command-related-information-info) |
+| `info` | Exibe informações relacionadas ao comando bsky. | [Exibindo informações relacionadas ao comando bsky (`info`)](#Mostrar-comando-info) |
 | `size` | Exibe o número de caracteres no texto especificado. | [Exibição de tamanho (`size`)](#size-display-size) |
 | `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#command-list-help-display-help) |
 | `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#Exibir-número-da-versão) |
@@ -450,8 +450,10 @@ Exibe o perfil do usuário especificado (`profile`).
  Este será o conteúdo da resposta da API `app.bsky.actor.getProfile`. 
  A opção `--output-id` é ignorada.
 
+
+# Mostrar comando info
+
 ## Exibindo informações relacionadas ao comando bsky (`info`)
-Exibe informações relacionadas ao comando bsky.
 
 ```bsky info <subcommand>```
 
