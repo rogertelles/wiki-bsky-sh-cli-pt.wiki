@@ -1,5 +1,10 @@
 # BEM-VINDO para o wiki-bsky-sh-cli-pt !
 
+## Em andamento a tradução
+
+## Agradecimentos 
+#### Quero agradecer ao grande trabalho feito por [bills-appworks](https://github.com/bills-appworks) e por compartilhar conosco. Recomendo incluir uma estrela no projeto aqui [bsky-sh-cli](https://github.com/bills-appworks/bsky-sh-cli)
+
 Traduzindo o app bsky-sh-cli (Bluesky em shell sh) wiki
 
 [README-PT](https://github.com/rogertelles/wiki-bsky-sh-cli-pt/wiki/README_PT)
