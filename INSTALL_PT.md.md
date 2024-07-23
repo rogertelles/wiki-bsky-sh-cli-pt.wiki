@@ -54,7 +54,7 @@ Se você criar ou modificar (adicionar) um script de login que defina a variáve
 7. Executa o processamento especificado.
 
 
-## `Opções de comando do install.sh`
+## Opções de comando do `install.sh`
 
 Você pode alterar o comportamento especificando as seguintes opções ao executar `install.sh`.
 - `--install-dir <caminho do diretório>`
