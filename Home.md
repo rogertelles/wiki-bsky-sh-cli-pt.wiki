@@ -1,4 +1,4 @@
-# BEM-VINDO para o wiki-bsky-sh-cli-pt !
+# BEM-VINDO para o wiki bsky-sh-cli em português !
 
 _Compatible version: v0.8.0_
 
