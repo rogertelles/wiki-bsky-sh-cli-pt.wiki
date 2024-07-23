@@ -100,7 +100,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `info` | Exibe informações relacionadas ao comando bsky. | [Exibindo informações relacionadas ao comando bsky (`info`)](#displaying-bsky-command-related-information-info) |
 | `size` | Exibe o número de caracteres no texto especificado. | [Exibição de tamanho (`size`)](#size-display-size) |
 | `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#command-list-help-display-help) |
-| `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#Exibir-número-da-versão-do-comando-bsky) |
+| `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#Exibir-número-da-versão) |
 
 # reference-by-command
 
@@ -505,7 +505,10 @@ Exibir uma lista de comandos.
 
 ```bsky help```
 
-## Exibir número da versão do comando bsky (`version`)
+## Exibir número da versão 
+
+Referente o comando bsky (`version`)
+
 # bsky-command-version-number-display-version
 
 Exibe o número da versão do comando bsky.
