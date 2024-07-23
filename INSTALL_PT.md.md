@@ -115,6 +115,6 @@ Copie os seguintes diretórios e arquivos incluídos nos arquivos fornecidos par
   - No estado inicial,é apenas um comentário sem alterar nenhuma configuração, portanto edite-o conforme apropriado (não há documentação sobre como configurá-lo no momento).
     - Para configurações de código de idioma pós-padrão, adicione a seguinte linha (ou remova o comentário da linha comentada existente e defina o valor).
        `BSKYSHCLI_POST_DEFAULT_LANGUAGES=<código de idioma>[,...]`
-      - Para obter informações sobre como escrever `<código de idioma>`, consulte [opções de comando `install.sh`](#installsh-command-options), consulte a descrição da opção `--config-langs`.
+      - Para obter informações sobre como escrever `<código de idioma>`, consulte [Opções do comando install.sh](#Opções-comando-installsh), consulte a descrição da opção `--config-langs`.
 
 Para executar o comando `bsky` sem especificar um caminho, edite o script de login de acordo com seu ambiente e adicione o caminho completo do diretório `bin` à variável de ambiente `PATH`.
