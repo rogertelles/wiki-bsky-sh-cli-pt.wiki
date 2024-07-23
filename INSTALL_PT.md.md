@@ -100,6 +100,8 @@ Você pode alterar o comportamento especificando as seguintes opções ao execut
       - Quando a opção `--config-langs` não é especificada:
         - O processamento não será executado.
 
+#manual-installation
+
 ## Instalação manual
 Se este instalador não cobrir seu método de instalação preferido (ou você não confiar nele), você poderá instalar localizando manualmente diretórios e arquivos.
 
