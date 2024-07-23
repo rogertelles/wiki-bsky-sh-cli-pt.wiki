@@ -507,9 +507,7 @@ Exibir uma lista de comandos.
 
 ## Exibir número da versão 
 
-Referente o comando bsky (`version`)
-
-# bsky-command-version-number-display-version
+Referente ao comando bsky (`version`)
 
 Exibe o número da versão do comando bsky.
 
