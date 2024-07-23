@@ -73,6 +73,7 @@ Exibe informações de versão do comando bsky. Se esta opção for especificada
 O formato da parte da opção é o seguinte:
 
 ```--version```
+#command
 
 # Comando :pencil2:
 Abaixo está uma lista de comandos no momento em que este documento foi criado/atualizado. Observe que pode haver diferenças em relação à situação real devido a razões de manutenção.
