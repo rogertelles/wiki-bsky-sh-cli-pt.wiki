@@ -87,7 +87,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `login` | Estabelece uma sessão com a conta especificada (handle). | [Login (`login`)](#login-login) |
 | `logout` | Descarta a sessão atual. | [Logout (`logout`)](#logout-logout) |
 | `timeline` | Exibe a linha do tempo da sua própria conta. | [Mostra Timeline (`timeline`)](#timeline-display-timeline) |
-| `feed` | Exibe um feed personalizado (gerador de feed). | [Exibição de feed personalizado (`feed`)](#custom-feed-display-feed) |
+| `feed` | Exibe um feed personalizado (gerador de feed). | [Exibição de feed personalizado (`feed`)](#Exibir-feed-personalizado) |
 | `author-feed` | Exibe o feed do usuário especificado (posts). | [Exibição de feed de usuário especificado (`author-feed`)](#specified-user-feed-display-author-feed) |
 | `post` | Posts um post (atualmente apenas texto). | [Post (`post`)](#post-post) |
 | `posts` | Faça várias postagens (thread posts, etc.). | [Várias postagens (posts) (`posts`)](#Multiple posts posts) |
@@ -138,7 +138,10 @@ Exibe a linha do tempo da conta em que você está conectado (postagens suas e d
 - `--output-via` instrui a exibir o nome do cliente (app) utilizado para a postagem, caso a informação exista nos dados da postagem (campo não oficial `via`).
 - `--output-json` saídas no formato JSON. Este é o conteúdo da resposta da API `app.bsky.feed.getTimeline`. As opções `--output-langs`, `--output-id` e `--output-via` são ignoradas.
 
-## Exibição de feed personalizada (`feed`)
+## Exibir feed personalizado
+
+Exibição de feed personalizada (`feed`)
+
 Exibe postagens do feed personalizado especificado (gerador de feed).
 
 ```bsky feed --actor <handle or DID> --record-key <record key> [--limit <contagem máxima de exibição>] [--next] [--output-langs] [--output-id] [--output-via] [--output-json]```
