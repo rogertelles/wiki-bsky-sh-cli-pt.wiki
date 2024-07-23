@@ -106,10 +106,10 @@ Copie os seguintes diretórios e arquivos incluídos nos arquivos fornecidos par
   - -> Diretamente no mesmo diretório arbitrário
   - Atualmente, os dois diretórios devem existir no mesmo diretório. Um método para especificar o caminho do diretório `lib` com uma variável de ambiente foi implementado, mas sua operação não foi confirmada.
 - arquivo `.bsky_sh_cli_rc.sample` 
-  - -> Directly under $HOME (user home directory) as file name `.bsky_sh_cli_rc` with the extension `.sample` removed.
-  - In the initial state, it is only a comment without changing any settings, so please edit it as appropriate (there is no documentation on how to set it up at the moment).
-    - For post default language code settings, add the following line (or uncomment the existing commented out line and set the value).
-       `BSKYSHCLI_POST_DEFAULT_LANGUAGES=<language code>[,...]`
-      - For information on how to write `<language code>`, see [`install.sh` command options](#installsh-command-options), see the description of the `--config-langs` option.
+  - -> Diretamente em $HOME (diretório inicial do usuário) como nome de arquivo `.bsky_sh_cli_rc` com a extensão `.sample` removida.
+  - No estado inicial,é apenas um comentário sem alterar nenhuma configuração, portanto edite-o conforme apropriado (não há documentação sobre como configurá-lo no momento).
+    - Para configurações de código de idioma pós-padrão, adicione a seguinte linha (ou remova o comentário da linha comentada existente e defina o valor).
+       `BSKYSHCLI_POST_DEFAULT_LANGUAGES=<código de idioma>[,...]`
+      - Para obter informações sobre como escrever `<código de idioma>`, consulte [opções de comando `install.sh`](#installsh-command-options), consulte a descrição da opção `--config-langs`.
 
-To run the `bsky` command without specifying a path, edit the login script according to your environment and add the full path of the `bin` directory to the environment variable `PATH`.
+Para executar o comando `bsky` sem especificar um caminho, edite o script de login de acordo com seu ambiente e adicione o caminho completo do diretório `bin` à variável de ambiente `PATH`.
