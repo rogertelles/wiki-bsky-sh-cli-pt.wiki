@@ -92,7 +92,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `post` | Posts um post (atualmente apenas texto). | [Post (`post`)](#post-post) |
 | `posts` | Faça várias postagens (thread posts, etc.). | [Várias postagens (posts) (`posts`)](#Multiple-posts) |
 | `reply` | Responder à postagem especificada. | [Responder (`reply`)](#Responder-reply) |
-| `repost` | Reposte (compartilhe com os seguidores) a postagem especificada. | [Repost (`repost`)](#repost-repost) |
+| `repost` | Reposte (compartilhe com os seguidores) a postagem especificada. | [Repost (`repost`)](#Repostar-repost) |
 | `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Quote post (`quote`)](#quote-post-quote) |
 | `like` | Curtir a postagem especificada. | [Curtir (`like`)](#like-like) |
 | `thread` | Exibe o tópico (relacionamento de resposta) referente à postagem especificada. | [Exibindo tópicos (reply-related posts) (`thread`)](#displaying-threads-reply-related-posts-thread) |
@@ -328,8 +328,9 @@ Se você especificar uma imagem, um cartão de link não será gerado, mesmo que
 
 Novas linhas no final do texto são ignoradas.
 
-## Repostagem (`repost`)
-Reposte (compartilhe com seus seguidores) uma postagem especificada.
+## Repostar repost
+ 
+Reposte (`repost`) (compartilhe com seus seguidores) uma postagem especificada.
 
 ```bsky repost --index <index> [--output-json]```
 
