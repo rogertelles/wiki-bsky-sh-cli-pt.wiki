@@ -3,7 +3,7 @@
 ## Em andamento a tradução
 
 ## Agradecimentos 
-#### Quero agradecer ao grande trabalho feito por [bills-appworks](https://github.com/bills-appworks) e por compartilhar conosco. Recomendo incluir uma estrela no projeto aqui [bsky-sh-cli](https://github.com/bills-appworks/bsky-sh-cli)
+#### Quero agradecer ao grande trabalho feito por [bills-appworks](https://github.com/bills-appworks) e por compartilhar conosco. <br>Recomendo incluir uma estrela no projeto aqui [bsky-sh-cli](https://github.com/bills-appworks/bsky-sh-cli)
 
 Traduzindo o app bsky-sh-cli (Bluesky em shell sh) wiki
 
