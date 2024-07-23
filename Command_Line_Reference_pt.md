@@ -98,7 +98,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `thread` | Exibe o tópico (relacionamento de resposta) referente à postagem especificada. | [Exibindo tópicos (reply-related posts) (`thread`)](#Exibir-tópicos-relativo-a-postagem) |
 | `profile` | Exibe o perfil do usuário especificado. | [Exibição de perfil (`profile`)](#Exibir-o-perfil) |
 | `info` | Exibe informações relacionadas ao comando bsky. | [Exibindo informações relacionadas ao comando bsky (`info`)](#Mostrar-comando-info) |
-| `size` | Exibe o número de caracteres no texto especificado. | [Exibição de tamanho (`size`)](#size-display-size) |
+| `size` | Exibe o número de caracteres no texto especificado. | [Exibição de tamanho (`size`)](#Exibir-tamanho) |
 | `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#command-list-help-display-help) |
 | `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#Exibir-número-da-versão) |
 
@@ -497,8 +497,9 @@ y apenas os alvos especificados. Se omitido, todos os alvos serão exibidos.
 | `--profile` | Exibe o nome do perfil da sessão ativa (não desconectada). `(padrão)` é a sessão quando nenhuma opção de perfil é especificada como opção global. |
 | `--output-json` | Saída em formato JSON. Outras opções são ignoradas. |
 
-## Exibição de tamanho (`size`)
-Exibe o número de caracteres no texto especificado.
+## Exibir tamanho 
+
+Exibe o número de caracteres no texto especificado (`size`).
 
 ```bsky size [--text '<text>'] [--text-files '<test file path>[:...]'] [--separator-prefix '<separator string>'] [--count-only] [--output-json]```
 
