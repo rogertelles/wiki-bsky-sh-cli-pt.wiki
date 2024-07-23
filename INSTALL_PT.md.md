@@ -20,52 +20,52 @@ Se você criar ou modificar (adicionar) um script de login que defina a variáve
    - Obrigatória
      - `curl`
      - `jq`
-     - `sed` : Requires GNU sed. Check for errors when specifying the `-z` option.
-   - Recommendation
-     - `file` (libmagic): If it does not exist, display a warning that image posting and link cards cannot be used and continue the installation.
-3. Copy the subdirectories `bin` and `lib` and the files under them to the specified installation directory.
-   - The copy destination installation directory is specified in [Startup options](#installsh-command-options), or if not specified, the following is suggested: If the proposal is not what you want, you can change it.
-     - The installation execution user is a super user (when executed with sudo or root):
+     - `sed` : Requer GNU sed. Verifique se há erros ao especificar a opção `-z`.
+   - Recomendação
+     - `file` (libmagic): Se não existir, exiba um aviso de que a postagem de imagens e os cartões de link não podem ser usados ​​e continue a instalação.
+3. Copie os subdiretórios `bin` e `lib` e os arquivos abaixo deles para o diretório de instalação especificado.
+   - O diretório de instalação de destino da cópia é especificado em [Opções de inicialização](#installsh-command-options) ou, se não for especificado, sugere-se o seguinte: Se a proposta não for o que você deseja, você pode alterá-la.
+     - O usuário de execução da instalação é um superusuário (quando executado com sudo ou root):
        - `/opt/bsky_sh_cli`
-     - If the installation execution user is a general user:
+     - Se o usuário de execução da instalação for um usuário geral:
        - `$HOME/.local/bsky_sh_cli`
-4. Check the setting status of the environment variable `PATH` to the `bin` subdirectory under the installation directory, and if it is not set, we will suggest creating or modifying (adding) a login script. If the proposal is not what you want, you can change it.
-   - The installation execution user is a super user (when executed with sudo or root):
+4. Verifique o status de configuração da variável de ambiente `PATH` no subdiretório `bin` no diretório de instalação e, se não estiver definido, sugeriremos criar ou modificar (adicionar) um script de login. Se a proposta não for o que você deseja, você pode alterá-la.
+   - O usuário de execução da instalação é um superusuário (quando executado com sudo ou root):
      - `/etc/profile.d/bsky_sh_cli.sh`
-   - If the installation execution user is a general user:
-     - Files found by checking the following sequentially
-       - If the execution shell is `/bin/bash`:
+   - Se o usuário na execução da instalação for um usuário geral/normal:
+     - Arquivos encontrados verificando o seguinte sequencialmente
+       - Se o shell de execução for `/bin/bash`:
          1. `$HOME/.bashrc`
          2. `$HOME/.bash_profile`
          3. `$HOME/.bash_login`
-       - If the execution shell is other than `/bin/bash` or the file is not found above:
+       - Se o shell de execução for diferente de `/bin/bash` ou o arquivo não for encontrado acima:
          - `$HOME/.profile`
-   - Add the following line (create the file if it doesn't exist):
+   - Adicione a seguinte linha (crie o arquivo se ele não existir):
      ````
-     PATH=$PATH:<specified installation directory>/bin
+     PATH=$PATH:<diretório de instalação especificado>/bin
      export PATH
      ````
-5. Suggests the installation of a Run Commands file that provides customization settings for this tool. You can skip it if you don't need it.
-   - The installation location of the Run Commands file is as follows.
+5. Sugere a instalação de um arquivo Run Commands que fornece configurações de personalização para esta ferramenta. Você pode pular se não precisar.
+   - O local de instalação do arquivo Run Commands é o seguinte.
      - `$HOME/.bsky_sh_cli_rc`
-   - If a file with the same name already exists, you will be asked to confirm whether to skip it. Please note that if you overwrite without skipping, the existing settings will be erased.
-     - If you want to keep the existing settings and check the settings file in the new version, please refer to the provided file `.bsky_sh_cli_rc.sample` without overwriting it.
-6. The contents specified above will be displayed in a list and you will be asked to confirm execution. If there is no problem with the content, please continue.
-7. Executes the specified processing.
+   - Se já existir um arquivo com o mesmo nome, você será solicitado a confirmar se deseja ignorá-lo. Observe que se você substituir sem pular, as configurações existentes serão apagadas.
+     - Se você quiser manter as configurações existentes e verificar o arquivo de configurações na nova versão, consulte o arquivo fornecido `.bsky_sh_cli_rc.sample` sem substituí-lo.
+6. O conteúdo especificado acima será exibido em uma lista e será solicitada a confirmação da execução. Se não houver problema com o conteúdo, continue.
+7. Executa o processamento especificado.
 
-## `install.sh` command options
-You can change the behavior by specifying the following options when running `install.sh`.
-- `--install-dir <directory path>`
-  - Specify the path specified by `<directory path>` as the installation destination directory.
+## `Opções de comando do install.sh`
+Você pode alterar o comportamento especificando as seguintes opções ao executar `install.sh`.
+- `--install-dir <caminho do diretório>`
+  - Especifique o caminho especificado por `<caminho do diretório>` como o diretório de destino da instalação.
 - `--config-path-file <login script file path>`
-  - Specify the path of the login script file for setting processing regarding the environment variable `PATH`.
+  - Especifique o caminho do arquivo de script de login para configurar o processamento em relação à variável de ambiente `PATH`.
 - `--skip-config-path`
-  - Skips the login script setting process regarding the environment variable `PATH`.
-  - The specification of the `--config-path-file` option is ignored.
+  - Ignora o processo de configuração do script de login em relação à variável de ambiente `PATH`.
+  - A especificação da opção `--config-path-file` é ignorada.
 - `--skip-rcfile-copy`
-  - Skips the Run Commands file installation process.
-- `--config-langs '<language code>[,...]'`
-  - Specify the default language code to be set when posting (e.g. 'en' for English, 'ja' for Japanese).
+  - Ignora o processo de instalação do arquivo Run Commands.
+- `--config-langs '<código de idioma>[,...]'`
+  - Especifique o código de idioma padrão a ser definido ao postar (por exemplo, 'en' para inglês, 'ja' para japonês, 'pt' para português).
   - Multiple languages can be specified separated by commas (e.g. en,ja).
   - Even if you do not set it here, you can specify it individually in the options when posting. The setting here will be the default language code if you do not specify it individually in the options when posting.
   - It will be ignored if the `--skip-config-path` option is specified or if the installation of the Run Commands file is skipped during the confirmation during installation.
