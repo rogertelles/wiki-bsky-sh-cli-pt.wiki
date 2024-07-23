@@ -529,7 +529,8 @@ Exibindo a lista de comandos de (`help`)
 
 Resultado...
 
-|commands:| funcionalidade |
+| --- | --- |
+|comandos:| funcionalidade |
 | --- | --- |
 |  login       | login to Bluesky for create session.  |
 |  logout      | logout from Bluesky for clear session.|
