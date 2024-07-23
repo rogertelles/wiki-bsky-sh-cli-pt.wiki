@@ -96,7 +96,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Citar post (`quote`)](#Citar-post) |
 | `like` | Curtir a postagem especificada. | [Curtir (`like`)](#like-like) |
 | `thread` | Exibe o tópico (relacionamento de resposta) referente à postagem especificada. | [Exibindo tópicos (reply-related posts) (`thread`)](#Exibir-tópicos-relativo-a-postagem) |
-| `profile` | Exibe o perfil do usuário especificado. | [Exibição de perfil (`profile`)](#profile-display-profile) |
+| `profile` | Exibe o perfil do usuário especificado. | [Exibição de perfil (`profile`)](#Exibir-o-perfil) |
 | `info` | Exibe informações relacionadas ao comando bsky. | [Exibindo informações relacionadas ao comando bsky (`info`)](#displaying-bsky-command-related-information-info) |
 | `size` | Exibe o número de caracteres no texto especificado. | [Exibição de tamanho (`size`)](#size-display-size) |
 | `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#command-list-help-display-help) |
@@ -433,8 +433,9 @@ Exibe o tópico (destino da resposta da postagem, cadeia de respostas à postage
 
 Como resultado, serão exibidos tópicos relacionados à resposta centralizados na postagem especificada. O índice da postagem especificada é 0, a direção da resposta é um índice começando com um número negativo e a resposta à postagem é um índice começando com um número positivo. Como pode haver múltiplas respostas a uma postagem, será criada uma estrutura em árvore que mostra o número de respostas em cada nível, separadas por hífens.
 
-## Exibição de perfil (`profile`)
-Exibe o perfil do usuário especificado.
+## Exibir o perfil
+ 
+Exibe o perfil do usuário especificado (`profile`).
 
 ```bsky profile --actor <handle or DID> [--output-id] [--output-json]```
 
