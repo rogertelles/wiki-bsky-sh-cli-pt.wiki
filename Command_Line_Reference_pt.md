@@ -527,6 +527,29 @@ Exibindo a lista de comandos de (`help`)
 
 ```bsky help```
 
+Resultado...
+
+commands:
+  login        login to Bluesky for create session.
+  logout       logout from Bluesky for clear session.
+  timeline     show timeline (now incomplete).
+  feed         show custom feed (feed generator).
+  author-feed  show author feed.
+  post         post text.
+  posts        multiple text posts.
+  reply        reply to existing post.
+  repost       repost of existing post.
+  quote        post by quoting an existing post.
+  like         like on existing post.
+  thread       show thread of specified post.
+  profile      show profile.
+  info         show session/meta informations.
+  size         show number of characters in text.
+  help         show this help.
+  version      show bsky CLI version.
+
+
+
 ## Exibir número da versão 
 
 Referente ao comando bsky (`version`)
