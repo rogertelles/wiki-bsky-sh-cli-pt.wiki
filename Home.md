@@ -1,4 +1,7 @@
-<div style="text-align:center"><img src="[logo](https://github.com/OzzyCzech/bluesky-icon/blob/main/src/bluesky-icon.svg)" /></div>
+**Align center:**
+<p align="center" width="100%">
+    <img width="33%" src="https://github.com/OzzyCzech/bluesky-icon/blob/main/src/bluesky-icon.svg"> 
+</p>
 
 ![logo BlueSky ](https://github.com/OzzyCzech/bluesky-icon/blob/main/src/bluesky-icon.svg)
 
