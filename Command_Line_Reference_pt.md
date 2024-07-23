@@ -122,6 +122,8 @@ Descarta a sessão (estado de login).
 
 ```bsky logout```
 
+# timeline-display-timeline
+
 ## Exibição da linha do tempo (`timeline`)
 Exibe a linha do tempo da conta em que você está conectado (postagens suas e dos usuários que você segue, etc.).
 
