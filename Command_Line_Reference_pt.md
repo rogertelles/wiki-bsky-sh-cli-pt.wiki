@@ -102,6 +102,8 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `help` | Exibir informações de ajuda para uma lista de comandos. | [Exibição de ajuda da lista de comandos (`help`)](#command-list-help-display-help) |
 | `version` | Exibe informações de versão para o comando bsky. | [exibição do número da versão do comando bsky (`version`)](#bsky-command-version-number-display-version) |
 
+# reference-by-command
+
 # Referência por comando
 Detalhes para cada comando descrito em [Comando](#command-geral) são fornecidos abaixo.
 
