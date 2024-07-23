@@ -66,31 +66,31 @@ Você pode alterar o comportamento especificando as seguintes opções ao execut
   - Ignora o processo de instalação do arquivo Run Commands.
 - `--config-langs '<código de idioma>[,...]'`
   - Especifique o código de idioma padrão a ser definido ao postar (por exemplo, 'en' para inglês, 'ja' para japonês, 'pt' para português).
-  - Multiple languages can be specified separated by commas (e.g. en,ja).
-  - Even if you do not set it here, you can specify it individually in the options when posting. The setting here will be the default language code if you do not specify it individually in the options when posting.
-  - It will be ignored if the `--skip-config-path` option is specified or if the installation of the Run Commands file is skipped during the confirmation during installation.
+  - Vários idiomas podem ser especificados separados por vírgulas (e.g. en,ja, pt).
+  - Mesmo que você não defina aqui, você pode especificá-lo individualmente nas opções ao postar. A configuração aqui será o código de idioma padrão se você não especificá-lo individualmente nas opções ao postar.
+  - Será ignorado se a opção `--skip-config-path` for especificada ou se a instalação do arquivo Run Commands for ignorada durante a confirmação durante a instalação.
 - `--skip-confirm`
-  - Skip various confirmations. Confirmations that are skipped and operations when skipped are as follows.
-    - Confirm overwriting if a directory with the same name as the specified installation directory exists:
-      - This will be an overwriting operation.
-    - Confirm execution of login script creation or modification process regarding environment variable `PATH`:
-      - If the subdirectory `bin` of the installation directory is already set in the environment variable `PATH`:
-        - Processing will not be executed.
-      - If the subdirectory `bin` of the installation directory is not set in the environment variable `PATH`:
-        - When specifying the `--skip-config-path` option:
-          - Processing will not be executed.
-        - When `--skip-config-path` option is not specified:
-          - This is an action that executes a process.
-          - The target login script file is as follows.
-            - When specifying the `--config-path-file` option:
-              - This will be the file path specified in the `--config-path-file` option.
-            - When `--config-path-file` option is not specified:
-              - This will be the file suggested by the installer. For suggested files, see [What `install.sh` does](#what-installsh-does).
-    - Install Run Commands file (`$HOME/.bsky_sh_cli_rc`):
-      - When specifying the `--skip-rcfile-copy` option:
-        - Processing will not be executed.
-      - When the `--skip-rcfile-copy` option is not specified:
-        - If the Run Commands file already exists, the process will not be executed. The Run Commands file will be installed if it does not exist.
+  - Ignore várias confirmações. As confirmações que são ignoradas e as operações quando ignoradas são as seguintes.
+    - Confirme a substituição se existir um diretório com o mesmo nome do diretório de instalação especificado:
+      - Esta será uma operação de substituição.
+    - Confirme a execução do processo de criação ou modificação do script de login em relação à variável de ambiente `PATH`:
+      - Se o subdiretório `bin` do diretório de instalação já estiver definido na variável de ambiente `PATH`:
+        - O processamento não será executado.
+      - Se o subdiretório `bin` do diretório de instalação não estiver definido na variável de ambiente `PATH`:
+        - Ao especificar a opção `--skip-config-path`:
+          - O processamento não será executado.
+        - Quando a opção `--skip-config-path` não é especificada:
+          - Esta é uma ação que executa um processo.
+          - O arquivo de script de login de destino é o seguinte.
+            - Ao especificar a opção `--config-path-file`:
+              - Este será o caminho do arquivo especificado na opção `--config-path-file`.
+            - Quando a opção `--config-path-file` não é especificada:
+              - Este será o arquivo sugerido pelo instalador. Para arquivos sugeridos, consulte [O que `install.sh` faz](#what-installsh-does).
+- - Instale o arquivo Executar Comandos (`$HOME/.bsky_sh_cli_rc`):
+      - Ao especificar a opção `--skip-rcfile-copy`:
+        - O processamento não será executado.
+      - Quando a opção `--skip-rcfile-copy` não é especificada:
+        - Se o arquivo Executar Comandos já existir, o processo não será executado. O arquivo Run Commands será instalado se não existir.
     - Setting the post default language code:
       - When specifying the `--config-langs` option:
         - The configuration is executed (changes the Run Commands file) with the value specified in the `--config-langs` option (only if the Run Commands file is installed).
