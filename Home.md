@@ -1,3 +1,5 @@
+<div style="text-align:center"><img src="[...](https://github.com/OzzyCzech/bluesky-icon/blob/main/src/bluesky-icon.svg)" /></div>
+
 ![logo BlueSky ](https://github.com/OzzyCzech/bluesky-icon/blob/main/src/bluesky-icon.svg)
 
 # BEM-VINDO para o wiki bsky-sh-cli em português !
