@@ -53,8 +53,9 @@ Se você criar ou modificar (adicionar) um script de login que defina a variáve
 6. O conteúdo especificado acima será exibido em uma lista e será solicitada a confirmação da execução. Se não houver problema com o conteúdo, continue.
 7. Executa o processamento especificado.
 
+#installsh-command-options
+
 ## `Opções de comando do install.sh`
-    #installsh-command-options
 
 Você pode alterar o comportamento especificando as seguintes opções ao executar `install.sh`.
 - `--install-dir <caminho do diretório>`
