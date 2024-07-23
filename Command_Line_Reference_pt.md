@@ -93,7 +93,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `posts` | Faça várias postagens (thread posts, etc.). | [Várias postagens (posts) (`posts`)](#Multiple-posts) |
 | `reply` | Responder à postagem especificada. | [Responder (`reply`)](#Responder-reply) |
 | `repost` | Reposte (compartilhe com os seguidores) a postagem especificada. | [Repost (`repost`)](#Repostar-repost) |
-| `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Quote post (`quote`)](#quote-post-quote) |
+| `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Quote post (`quote`)](#Citar-post) |
 | `like` | Curtir a postagem especificada. | [Curtir (`like`)](#like-like) |
 | `thread` | Exibe o tópico (relacionamento de resposta) referente à postagem especificada. | [Exibindo tópicos (reply-related posts) (`thread`)](#displaying-threads-reply-related-posts-thread) |
 | `profile` | Exibe o perfil do usuário especificado. | [Exibição de perfil (`profile`)](#profile-display-profile) |
@@ -348,8 +348,11 @@ Reposte (`repost`) (compartilhe com seus seguidores) uma postagem especificada.
 
 Como resultado da execução, será exibido o post a ser repostado e o uri de repostagem (AT-URI).
 
-## Citação de postagem (`quote`)
-Citando e postando a postagem especificada.
+## Citar post
+
+Citação de postagem (`quote`)
+
+Citando e postando uma postagem especificada.
 
 ```bsky quote --index <index> [--text '<text>'] [--text-file '<caminho para arquivo de texto>''] [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
