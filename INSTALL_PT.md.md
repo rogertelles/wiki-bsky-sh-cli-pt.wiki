@@ -1,13 +1,13 @@
-# About installation
+# Sobre a instalação
 
-## Overview
-You can install this tool in your environment by running the simple installer: `install.sh` included in the provided file.
+## Visão geral
+Você pode instalar esta ferramenta em seu ambiente executando o instalador simples: `install.sh` incluído no arquivo fornecido.
 
-The following describes what to do. If it does not meet your needs, please refer to [Manual installation](#manual-installation).
+O seguinte descreve o que fazer. Se não atender às suas necessidades, consulte [Instalação manual](#manual-installation).
 
-If necessary, you will be asked to confirm execution or input during installation (confirmation or input may not be required depending on the [install.sh command option](#installsh-command-options) specification).
+Se necessário, você será solicitado a confirmar a execução ou entrada durante a instalação (a confirmação ou entrada pode não ser necessária dependendo da [opção de comando install.sh](#installsh-command-options)).
 
-If you create or modify (add) a login script that sets the environment variable `PATH` during the installation process, the environment variable `PATH` will not be set immediately after the installation is completed. To execute the `bsky` command without specifying a path, log in to the shell again.
+Se você criar ou modificar (adicionar) um script de login que defina a variável de ambiente `PATH` durante o processo de instalação, a variável de ambiente `PATH` não será definida imediatamente após a conclusão da instalação. Para executar o comando `bsky` sem especificar um caminho, faça login no shell novamente.
 
 ## What `install.sh` does
 1. Check the existence of some files under the subdirectories `bin` and `lib`. It is assumed that the directory and file structure is the same as provided.
