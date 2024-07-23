@@ -91,7 +91,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `author-feed` | Exibe o feed do usuário especificado (posts). | [Exibição de feed de usuário especificado (`author-feed`)](#Exibir-feed-de-usuário-especificado) |
 | `post` | Posts um post (atualmente apenas texto). | [Post (`post`)](#post-post) |
 | `posts` | Faça várias postagens (thread posts, etc.). | [Várias postagens (posts) (`posts`)](#Multiple-posts) |
-| `reply` | Responder à postagem especificada. | [Responder (`reply`)](#reply-reply) |
+| `reply` | Responder à postagem especificada. | [Responder (`reply`)](#Responder-reply) |
 | `repost` | Reposte (compartilhe com os seguidores) a postagem especificada. | [Repost (`repost`)](#repost-repost) |
 | `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Quote post (`quote`)](#quote-post-quote) |
 | `like` | Curtir a postagem especificada. | [Curtir (`like`)](#like-like) |
@@ -285,8 +285,9 @@ Imagens e índice de links não são suportados atualmente.
 
 Novas linhas no final do texto são ignoradas.
 
-## Responder (`reply`)
-Responder à postagem especificada.
+## Responder reply 
+
+Responder à postagem especificada, o popular (`reply`).
 
 ```bsky reply --index <index> [--text '<text>'] [--text-file '<caminho para arquivo de texto>''] [--image<N> <path to image file> [--alt<N> '<alt text>']]... [--linkcard-index <link index>] [--url <display mode>] [--langs '<language code>[,...]'] [--preview] [--output-json]```
 
