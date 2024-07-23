@@ -527,9 +527,8 @@ Exibindo a lista de comandos de (`help`)
 
 ```bsky help```
 
-Resultado...
+Resultado do comando...
 
-| --- | --- |
 |comandos:| funcionalidade |
 | --- | --- |
 |  login       | login to Bluesky for create session.  |
