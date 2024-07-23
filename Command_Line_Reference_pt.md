@@ -233,8 +233,9 @@ Novas linhas no final do texto são ignoradas.
 
 ## Multiple posts
 
-Várias postagens (`posts`)
-Faça várias postagens. Você pode selecionar postagens de tópicos, etc. Atualmente, apenas texto pode ser especificado.
+Várias postagens (`posts`) <br>
+ Faça várias postagens. <br>
+ Você pode selecionar postagens de tópicos, etc. Atualmente, apenas texto pode ser especificado.
 
 ```bsky posts [--mode <multiple post mode>] [--text '<text>'] [--text-files '<Caminho do arquivo>[:...]'] [--url <display mode>] [--langs '<language code>[,...]'] [--separator-prefix '<string delimitadora>'] [--preview] [--output-json]```
 
