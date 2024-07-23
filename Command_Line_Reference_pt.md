@@ -86,7 +86,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | --- | --- | --- |
 | `login` | Estabelece uma sessão com a conta especificada (handle). | [Login (`login`)](#login-login) |
 | `logout` | Descarta a sessão atual. | [Logout (`logout`)](#logout-logout) |
-| `timeline` | Exibe a linha do tempo da sua própria conta. | [Mostra Timeline (`timeline`)](#Exibição-da-linha-do-tempo) |
+| `timeline` | Exibe a linha do tempo da sua própria conta. | [Mostra Timeline (`timeline`)](#timeline-display-timeline) |
 | `feed` | Exibe um feed personalizado (gerador de feed). | [Exibição de feed personalizado (`feed`)](#custom-feed-display-feed) |
 | `author-feed` | Exibe o feed do usuário especificado (posts). | [Exibição de feed de usuário especificado (`author-feed`)](#specified-user-feed-display-author-feed) |
 | `post` | Posts um post (atualmente apenas texto). | [Post (`post`)](#post-post) |
