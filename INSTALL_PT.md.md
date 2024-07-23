@@ -91,21 +91,21 @@ Você pode alterar o comportamento especificando as seguintes opções ao execut
         - O processamento não será executado.
       - Quando a opção `--skip-rcfile-copy` não é especificada:
         - Se o arquivo Executar Comandos já existir, o processo não será executado. O arquivo Run Commands será instalado se não existir.
-    - Setting the post default language code:
-      - When specifying the `--config-langs` option:
-        - The configuration is executed (changes the Run Commands file) with the value specified in the `--config-langs` option (only if the Run Commands file is installed).
-      - When `--config-langs` option is not specified:
-        - Processing will not be executed.
+    - Configurando o código de idioma pós-padrão:
+      - Ao especificar a opção `--config-langs`:
+        - A configuração é executada (altera o arquivo Run Commands) com o valor especificado na opção `--config-langs` (somente se o arquivo Run Commands estiver instalado).
+      - Quando a opção `--config-langs` não é especificada:
+        - O processamento não será executado.
 
-## Manual installation
-If this installer does not cover your preferred installation method (or you do not trust it), you can install by manually locating directories and files.
+## Instalação manual
+Se este instalador não cobrir seu método de instalação preferido (ou você não confiar nele), você poderá instalar localizando manualmente diretórios e arquivos.
 
-Please copy the following directories and files included in the provided files to the corresponding location.
+Copie os seguintes diretórios e arquivos incluídos nos arquivos fornecidos para o local correspondente.
 
-- `bin` directory and `lib` directory
-  - -> Directly under the same arbitrary directory
-  - Currently, the two directories must exist under the same directory. A method of specifying the `lib` directory path with an environment variable has been implemented, but its operation has not been confirmed.
-- `.bsky_sh_cli_rc.sample` file
+- Diretório `bin` e diretório `lib`
+  - -> Diretamente no mesmo diretório arbitrário
+  - Atualmente, os dois diretórios devem existir no mesmo diretório. Um método para especificar o caminho do diretório `lib` com uma variável de ambiente foi implementado, mas sua operação não foi confirmada.
+- arquivo `.bsky_sh_cli_rc.sample` 
   - -> Directly under $HOME (user home directory) as file name `.bsky_sh_cli_rc` with the extension `.sample` removed.
   - In the initial state, it is only a comment without changing any settings, so please edit it as appropriate (there is no documentation on how to set it up at the moment).
     - For post default language code settings, add the following line (or uncomment the existing commented out line and set the value).
