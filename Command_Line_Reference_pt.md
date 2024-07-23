@@ -90,7 +90,7 @@ Você pode exibir a ajuda para cada comando especificando ajuda ao lado de cada 
 | `feed` | Exibe um feed personalizado (gerador de feed). | [Exibição de feed personalizado (`feed`)](#Exibir-feed-personalizado) |
 | `author-feed` | Exibe o feed do usuário especificado (posts). | [Exibição de feed de usuário especificado (`author-feed`)](#Exibir-feed-de-usuário-especificado) |
 | `post` | Posts um post (atualmente apenas texto). | [Post (`post`)](#post-post) |
-| `posts` | Faça várias postagens (thread posts, etc.). | [Várias postagens (posts) (`posts`)](#Multiple posts posts) |
+| `posts` | Faça várias postagens (thread posts, etc.). | [Várias postagens (posts) (`posts`)](#Multiple-posts) |
 | `reply` | Responder à postagem especificada. | [Responder (`reply`)](#reply-reply) |
 | `repost` | Reposte (compartilhe com os seguidores) a postagem especificada. | [Repost (`repost`)](#repost-repost) |
 | `quote` | Citando a postagem especificada e postando-a (atualmente apenas texto). | [Quote post (`quote`)](#quote-post-quote) |
@@ -231,7 +231,9 @@ Se você especificar uma imagem, um cartão de link não será gerado, mesmo que
 
 Novas linhas no final do texto são ignoradas.
 
-## Várias postagens (`posts`)
+## Multiple posts
+
+Várias postagens (`posts`)
 Faça várias postagens. Você pode selecionar postagens de tópicos, etc. Atualmente, apenas texto pode ser especificado.
 
 ```bsky posts [--mode <multiple post mode>] [--text '<text>'] [--text-files '<Caminho do arquivo>[:...]'] [--url <display mode>] [--langs '<language code>[,...]'] [--separator-prefix '<string delimitadora>'] [--preview] [--output-json]```
