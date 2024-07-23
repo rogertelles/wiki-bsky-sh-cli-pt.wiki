@@ -5,7 +5,7 @@ Você pode instalar esta ferramenta em seu ambiente executando o instalador simp
 
 O seguinte descreve o que fazer. Se não atender às suas necessidades, consulte [Instalação manual](#Instalação-manual).
 
-Se necessário, você será solicitado a confirmar a execução ou entrada durante a instalação (a confirmação ou entrada pode não ser necessária dependendo da [opção de comando install.sh](#Opções-de-comando-do-install.sh)).
+Se necessário, você será solicitado a confirmar a execução ou entrada durante a instalação (a confirmação ou entrada pode não ser necessária dependendo da [opção de comando install.sh](#Opções-de-comando-do)).
 
 Se você criar ou modificar (adicionar) um script de login que defina a variável de ambiente `PATH` durante o processo de instalação, a variável de ambiente `PATH` não será definida imediatamente após a conclusão da instalação. Para executar o comando `bsky` sem especificar um caminho, faça login no shell novamente.
 
